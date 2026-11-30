@@ -1,0 +1,142 @@
+{
+ "date": "2026-11-30",
+ "attempts": [
+  {
+   "stories": [
+    "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce updates AWS integrations and Marketplace sales figures",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "SF RELEASE",
+        "title": "Salesforce and AWS integration updates",
+        "text": "Salesforce has now passed $8 billion in AWS Marketplace sales. The new Salesforce plugin for Quick is launching in beta. The Tableau plugin for AWS Quick and Informatica plugin for AWS Quick are generally available. The Informatica integration with Kiro is launching in preview.",
+        "why_it_matters": "Review these new plugin releases to determine if they fit your client integration architectures."
+       }
+      ],
+      "question": "Which of today's updates matters most for our client orgs this week?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce has now passed $8 billion in AWS Marketplace sales.",
+       "evidence": "Salesforce has now passed $8 billion in AWS Marketplace sales."
+      },
+      {
+       "id": "f2",
+       "fact": "The new Salesforce plugin for Quick is launching in beta.",
+       "evidence": "The new Salesforce plugin, launching in beta in Quick, designed around how sellers work."
+      },
+      {
+       "id": "f3",
+       "fact": "The Tableau plugin for AWS Quick and Informatica plugin for AWS Quick are generally available.",
+       "evidence": "The Tableau plugin for AWS Quick and, Informatica plugin for AWS Quick are generally available."
+      },
+      {
+       "id": "f4",
+       "fact": "The Informatica integration with Kiro is launching in preview.",
+       "evidence": "A new Informatica integration, now in public preview, lets developers build automated data integration pipelines with Informatica directly in Kiro."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Monday, 30 Nov 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce and AWS integration updates",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce has now passed $8 billion in AWS Marketplace sales.\n- The new Salesforce plugin for Quick is launching in beta.\n- The Tableau plugin for AWS Quick and Informatica plugin for AWS Quick are generally available.\n- The Informatica integration with Kiro is launching in preview.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review these new plugin releases to determine if they fit your client integration architectures.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Which of today's updates matters most for our client orgs this week?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
