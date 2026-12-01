@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-02",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce Launches Missionforce Foundry as OpenAI Expands AWS Partnership",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "OpenAI and AWS Expand Partnership with Bedrock Integrations and Credits",
+        "text": "Amazon Bedrock Managed Agents for OpenAI is available in public preview for long-context tasks. OpenAI offers up to $25 million in AWS credits to eligible essential services customers, giving up to $50,000 per customer expiring on March 31, 2027. GPT-6.2 Cyber is planned for Bedrock with stronger performance on cyber tasks.",
+        "why_it_matters": "Identify eligible essential services clients who can apply for AWS credits to support AI agent deployments."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce Launches Missionforce Foundry for Government and Regulated Industries",
+        "text": "Salesforce launched Missionforce Foundry on December 1, 2026, as a sovereign platform for government and regulated organizations. Internal testing of an NVIDIA Nemotron 3 Nano Omni model fine-tuned in Missionforce Foundry increased wildfire detection rates from 26% to 88.4%. EMBERPOINT plans to use the SOV-Transcribe-1 model to convert radio traffic into searchable records.",
+        "why_it_matters": "Advise public sector clients on Missionforce Foundry to meet strict sovereignty and custom AI model requirements."
+       }
+      ],
+      "question": "How would you advise a public sector client who wants to evaluate Missionforce Foundry for their data?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks.",
+       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks."
+      },
+      {
+       "id": "f2",
+       "fact": "GPT-6.2 Cyber is planned to come soon to Bedrock with stronger performance on cyber tasks and more efficient token use.",
+       "evidence": "GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+      },
+      {
+       "id": "f3",
+       "fact": "OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries.",
+       "evidence": "To help teams get started with Daybreak⁠, we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries."
+      },
+      {
+       "id": "f4",
+       "fact": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock, expiring on March 31, 2027.",
+       "evidence": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
+      },
+      {
+       "id": "f5",
+       "fact": "OpenAI made it easier for companies to purchase ChatGPT Enterprise through AWS Marketplace last month.",
+       "evidence": "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "On December 1, 2026, Salesforce launched Missionforce Foundry as a new sovereign platform for government and regulated organizations.",
+       "evidence": "SAN FRANCISCO and WASHINGTON, December 1, 2026 — Salesforce, the world’s #1 CRM, today launched Missionforce Foundry, a new sovereign platform from Missionforce"
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce announced an expanded collaboration with NVIDIA to integrate CUDA-X libraries and enhanced NVIDIA Nemotron open models into Missionforce Foundry.",
+       "evidence": "Salesforce also announced an expanded collaboration with NVIDIA today to integrate enhanced NVIDIA Nemotron open models and CUDA-X™ libraries into Missionforce Foundry"
+      },
+      {
+       "id": "f3",
+       "fact": "In internal testing, fine-tuning an NVIDIA Nemotron 3 Nano Omni wildfire detection model in Missionforce Foundry increased its detection rate from 26% to 88.4%.",
+       "evidence": "In internal testing, its detection rate rose from 26% to 88.4%, a 3.4x improvement, with no increase in false positives."
+      },
+      {
+       "id": "f4",
+       "fact": "Wildfire intelligence company EMBERPOINT is exploring the use of Missionforce Foundry to integrate data signals and optimize response operations.",
+       "evidence": "EMBERPOINT, a wildfire intelligence company built to give first responders an operational advantage, is exploring use of Missionforce Foundry to integrate data signals"
+      },
+      {
+       "id": "f5",
+       "fact": "Planned capabilities for EMBERPOINT include a real-time interactive map showing how response teams and assets are deployed in the field.",
+       "evidence": "Planned capabilities include a real-time, interactive map of how response teams and assets are deployed in the field, giving leaders a complete view of operations."
+      },
+      {
+       "id": "f6",
+       "fact": "EMBERPOINT will use Missionforce's new open-weight voice model, SOV-Transcribe-1, to convert radio traffic into a searchable record.",
+       "evidence": "EMBERPOINT will use Missionforce’s new open-weight voice model, SOV-Transcribe-1, to turn radio traffic into a searchable record, helping reduce the risk that critical information is lost."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Salesforce Ben: HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Wednesday, 02 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] OpenAI and AWS Expand Partnership with Bedrock Integrations and Credits",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Amazon Bedrock Managed Agents for OpenAI is available in public preview for long-context tasks.\n- OpenAI offers up to $25 million in AWS credits to eligible essential services customers, giving up to $50,000 per customer expiring on March 31, 2027.\n- GPT-6.2 Cyber is planned for Bedrock with stronger performance on cyber tasks.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Identify eligible essential services clients who can apply for AWS credits to support AI agent deployments.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/index/openai-aws-reinvent-2026"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce Launches Missionforce Foundry for Government and Regulated Industries",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce launched Missionforce Foundry on December 1, 2026, as a sovereign platform for government and regulated organizations.\n- Internal testing of an NVIDIA Nemotron 3 Nano Omni model fine-tuned in Missionforce Foundry increased wildfire detection rates from 26% to 88.4%.\n- EMBERPOINT plans to use the SOV-Transcribe-1 model to convert radio traffic into searchable records.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Advise public sector clients on Missionforce Foundry to meet strict sovereignty and custom AI model requirements.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 How would you advise a public sector client who wants to evaluate Missionforce Foundry for their data?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

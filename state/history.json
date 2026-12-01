@@ -482,6 +482,88 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": 2,
+   "kind": "story",
+   "reason": "",
+   "headline": "Salesforce Launches Missionforce Foundry as OpenAI Expands AWS Partnership",
+   "stories": [
+    {
+     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "source": "OpenAI News",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks.",
+       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks."
+      },
+      {
+       "id": "f2",
+       "fact": "GPT-6.2 Cyber is planned to come soon to Bedrock with stronger performance on cyber tasks and more efficient token use.",
+       "evidence": "GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+      },
+      {
+       "id": "f3",
+       "fact": "OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries.",
+       "evidence": "To help teams get started with Daybreak⁠, we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries."
+      },
+      {
+       "id": "f4",
+       "fact": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock, expiring on March 31, 2027.",
+       "evidence": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
+      },
+      {
+       "id": "f5",
+       "fact": "OpenAI made it easier for companies to purchase ChatGPT Enterprise through AWS Marketplace last month.",
+       "evidence": "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace."
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+     "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
+     "source": "Salesforce News",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "On December 1, 2026, Salesforce launched Missionforce Foundry as a new sovereign platform for government and regulated organizations.",
+       "evidence": "SAN FRANCISCO and WASHINGTON, December 1, 2026 — Salesforce, the world’s #1 CRM, today launched Missionforce Foundry, a new sovereign platform from Missionforce"
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce announced an expanded collaboration with NVIDIA to integrate CUDA-X libraries and enhanced NVIDIA Nemotron open models into Missionforce Foundry.",
+       "evidence": "Salesforce also announced an expanded collaboration with NVIDIA today to integrate enhanced NVIDIA Nemotron open models and CUDA-X™ libraries into Missionforce Foundry"
+      },
+      {
+       "id": "f3",
+       "fact": "In internal testing, fine-tuning an NVIDIA Nemotron 3 Nano Omni wildfire detection model in Missionforce Foundry increased its detection rate from 26% to 88.4%.",
+       "evidence": "In internal testing, its detection rate rose from 26% to 88.4%, a 3.4x improvement, with no increase in false positives."
+      },
+      {
+       "id": "f4",
+       "fact": "Wildfire intelligence company EMBERPOINT is exploring the use of Missionforce Foundry to integrate data signals and optimize response operations.",
+       "evidence": "EMBERPOINT, a wildfire intelligence company built to give first responders an operational advantage, is exploring use of Missionforce Foundry to integrate data signals"
+      },
+      {
+       "id": "f5",
+       "fact": "Planned capabilities for EMBERPOINT include a real-time interactive map showing how response teams and assets are deployed in the field.",
+       "evidence": "Planned capabilities include a real-time, interactive map of how response teams and assets are deployed in the field, giving leaders a complete view of operations."
+      },
+      {
+       "id": "f6",
+       "fact": "EMBERPOINT will use Missionforce's new open-weight voice model, SOV-Transcribe-1, to convert radio traffic into a searchable record.",
+       "evidence": "EMBERPOINT will use Missionforce’s new open-weight voice model, SOV-Transcribe-1, to turn radio traffic into a searchable record, helping reduce the risk that critical information is lost."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }
