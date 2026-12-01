@@ -80,7 +80,7 @@ Run `python3 -m newsletter run --dry-run --force`.
 It builds a real post from real news but sends nothing and saves nothing. Read the output:
 - Check it names real stories with the right links.
 - Check the tone. To change the voice, edit `prompts/style_guide.md`. To change weekday themes, edit `config.json`.
-- Test other days: `--weekday 4` shows a Friday quiz post.
+- Test other days: `--weekday 4` shows the Friday quiz poll; `--weekday 5` shows the Saturday answers post (needs a Friday quiz in history). Scoring is done by the Power Automate flow that receives the Submit button (it gets `quiz_date`, `answer_key` and `q1`..`q3`); set `quiz_results_link` in config.json to link the results list.
 It is normal for some days to use a backup post. That means the safety checks did their job.
 
 ## Step 7. Put the project on GitHub

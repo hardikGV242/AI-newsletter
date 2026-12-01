@@ -232,6 +232,27 @@ def build_story_post(cfg, llm, theme, friday, st, now, today, run_log, log):
 
 # ---------------------------------------------------------------- the daily run
 
+def _run_reveal(cfg, st, history_path, today, local, dry_run, force, log):
+    """Saturday morning: post the answers of Friday's quiz."""
+    post = state_mod.pending_quiz(st, today)
+    if post is None:
+        log("Saturday: no quiz waiting for answers.")
+        return None
+    message = card_mod.build_reveal(cfg, post["quiz"], post["date"], local.strftime("%A, %d %b %Y"))
+    if dry_run:
+        log("DRY RUN: nothing was posted or saved. The message would be:")
+        log(json.dumps(message, indent=1, ensure_ascii=False))
+        return post
+    url = os.environ.get("TEAMS_WEBHOOK_URL")
+    if not url:
+        raise RuntimeError("TEAMS_WEBHOOK_URL is not set")
+    teams.post_card(url, message)
+    post["quiz_revealed"] = True
+    state_mod.save(history_path, st)
+    log(f"Posted quiz answers for {post['date']}.")
+    return post
+
+
 def run(cfg, llm, *, now=None, dry_run=False, force=False, weekday=None,
         state_dir=None, log=print, alert=None):
     now = now or datetime.now(timezone.utc)
@@ -241,6 +262,9 @@ def run(cfg, llm, *, now=None, dry_run=False, force=False, weekday=None,
     state_dir = Path(state_dir or ROOT / "state")
     history_path = str(state_dir / "history.json")
     st = state_mod.load(history_path)
+
+    if wd == 5:
+        return _run_reveal(cfg, st, history_path, today, local, dry_run, force, log)
 
     if not force:
         if wd >= 5:
@@ -275,7 +299,7 @@ def run(cfg, llm, *, now=None, dry_run=False, force=False, weekday=None,
         if alert and not dry_run:
             alert(f"Newsletter: a backup post was used today because {reason}.")
 
-    message = card_mod.build(cfg, theme, outcome, reveal, local.strftime("%A, %d %b %Y"))
+    message = card_mod.build(cfg, theme, outcome, reveal, local.strftime("%A, %d %b %Y"), today)
 
     if dry_run:
         log("DRY RUN: nothing was posted or saved. The message would be:")

@@ -287,15 +287,22 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual(outcome["kind"], "backup")
         self.assertEqual(len(self.sent), 1)
 
-    def test_friday_quiz_then_answers_on_monday(self):
+    def test_friday_quiz_poll_then_answers_on_saturday(self):
         friday = datetime(2026, 12, 4, 4, 0, tzinfo=timezone.utc)
         self.go(FakeLLM(), friday)
-        self.assertIn("Reveal Answers", json.dumps(self.sent[0]))
+        friday_card = json.dumps(self.sent[0])
+        self.assertIn("Input.ChoiceSet", friday_card)
+        self.assertIn("Action.Submit", friday_card)
+        self.assertNotIn("Reveal Answers", friday_card)
         self.assertEqual(len(self.history()[0]["quiz"]), 3)
-        monday = datetime(2026, 12, 7, 4, 0, tzinfo=timezone.utc)
-        self.go(FakeLLM(), monday)
-        self.assertNotIn("Reveal Answers", json.dumps(self.sent[1]))
+        self.assertFalse(self.history()[0]["quiz_revealed"])
+        saturday = datetime(2026, 12, 5, 4, 0, tzinfo=timezone.utc)
+        self.go(FakeLLM(), saturday)
+        self.assertEqual(len(self.sent), 2)
+        self.assertIn("Answer:", json.dumps(self.sent[1]))
         self.assertTrue(self.history()[0]["quiz_revealed"])
+        self.go(FakeLLM(), saturday)
+        self.assertEqual(len(self.sent), 2)
 
     def test_same_story_is_not_repeated(self):
         monday = datetime(2026, 11, 30, 4, 0, tzinfo=timezone.utc)

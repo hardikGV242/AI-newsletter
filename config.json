@@ -2,6 +2,7 @@
   "newsletter_name": "⚡ SF & AI Daily Pulse",
   "subtitle": "Curated by Gemini for our Salesforce Team",
   "feedback_link": "",
+  "quiz_results_link": "",
   "timezone": "Asia/Kolkata",
   "skip_dates": [],
   "model": "gemini-3.5-flash",
@@ -44,7 +45,7 @@
     "4": {
       "name": "Quiz time",
       "guide": "Keep why_it_matters as one actionable Client Impact sentence for client Salesforce orgs or delivery.",
-      "question_hint": "Ask people to reply with their quiz answers before clicking Reveal Answers."
+      "question_hint": "Ask people to submit the Friday quiz; answers and scores come out Saturday morning."
     }
   }
 }
