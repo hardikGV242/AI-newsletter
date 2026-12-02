@@ -1,15 +1,15 @@
 name: Daily newsletter
 
 on:
-  schedule:
+  #schedule:
     # Times are UTC. 03:50 UTC = 09:20 AM India time, Monday to Friday (Saturday = quiz answers).
     # The two later runs are a safety net: they do nothing if today's post is already out.
-    - cron: "50 3 * * 1-5"
-    - cron: "35 4 * * 1-5"
-    - cron: "35 5 * * 1-5"
+    #- cron: "50 3 * * 1-5"
+    #- cron: "35 4 * * 1-5"
+    #- cron: "35 5 * * 1-5"
     # Saturday: post Friday's quiz answers (also 09:20 AM India time).
-    - cron: "50 3 * * 6"
-    - cron: "35 4 * * 6"
+    #- cron: "50 3 * * 6"
+    #- cron: "35 4 * * 6"
   workflow_dispatch:
     inputs:
       dry_run:
