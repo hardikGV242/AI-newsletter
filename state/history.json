@@ -564,6 +564,93 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": 2,
+   "kind": "story",
+   "reason": "",
+   "headline": "Updates on document conversion models and new nonprofit fundraising agents.",
+   "stories": [
+    {
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+     "source": "Hugging Face Blog",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "IBM published the article about Granite Docling V2 on November 30, 2026.",
+       "evidence": "Enterprise Article Published November 30, 2026 Upvote 31"
+      },
+      {
+       "id": "f2",
+       "fact": "Granite Docling V2 consists of two compact, open models that convert pages into structured documents in a single step.",
+       "evidence": "Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step"
+      },
+      {
+       "id": "f3",
+       "fact": "The Granite Docling V2 2B model provides the highest accuracy across ten benchmarks and the best page layout.",
+       "evidence": "Granite Docling V2 2B: our most accurate model, with the highest accuracy across ten benchmarks and the best page layout."
+      },
+      {
+       "id": "f4",
+       "fact": "The Granite Docling V2 500M model achieves close accuracy at 18.49 pages per second on one H100.",
+       "evidence": "Granite Docling V2 500M: close behind in accuracy at 18.49 pages per second on one H100."
+      },
+      {
+       "id": "f5",
+       "fact": "Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy faster in Docling for IBM watsonx and Docling for IBM watsonx Software.",
+       "evidence": "Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy, faster, in Docling for IBM watsonx and Docling for IBM watsonx Software."
+      },
+      {
+       "id": "f6",
+       "fact": "Both models are open under the Apache 2.0 license.",
+       "evidence": "Both models are open under the Apache 2.0 license and run with Hugging Face Transformers"
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
+     "title": "New Purpose-Built Agents from Salesforce Help Nonprofits Connect with Donors and Maximize Donations",
+     "source": "Salesforce News",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce is adding three fundraising agents to its portfolio of nonprofit agents to help address donor retention challenges.",
+       "evidence": "Salesforce is adding three fundraising agents to its portfolio of nonprofit agents."
+      },
+      {
+       "id": "f2",
+       "fact": "Nearly 81% of first-time donors never give again because post-campaign follow-up buries lean teams in spreadsheets and routine receipt emails.",
+       "evidence": "nearly 81% of first-time donors never give again, largely because post-campaign follow-up buries lean teams in spreadsheets and routine receipt emails"
+      },
+      {
+       "id": "f3",
+       "fact": "The Donor Engagement Agent compiles an instant, scannable donor pre-meeting brief covering propensity to give, giving history, recent touchpoints, and current relationship status.",
+       "evidence": "This agent compiles an instant, scannable donor pre-meeting brief for fundraisers that covers propensity to give, giving history, recent touchpoints, and current relationship status."
+      },
+      {
+       "id": "f4",
+       "fact": "The Donor Support Agent provides 24/7 support in real time and natural language inside a donor portal to handle routine account upkeep.",
+       "evidence": "This agent provides support 24/7 in real time and natural language right within a donor portal, resolving everyday requests"
+      },
+      {
+       "id": "f5",
+       "fact": "The Applicant and Grantee Support Agent answers applicant and grantee questions 24/7 using verified program guidelines inside a foundation’s grantmaking portal.",
+       "evidence": "Embedded directly inside a foundation’s grantmaking portal, this agent answers applicant and grantee questions 24/7 using verified program guidelines"
+      },
+      {
+       "id": "f6",
+       "fact": "More than 65,700 nonprofits worldwide run on Salesforce technology for free or at a steep discount through the Power of Us Program.",
+       "evidence": "more than 65,700 nonprofits worldwide run on Salesforce technology for free or at a steep discount through the Power of Us Program"
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }

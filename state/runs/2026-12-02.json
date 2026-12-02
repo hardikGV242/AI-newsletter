@@ -3,30 +3,154 @@
  "attempts": [
   {
    "stories": [
-    "https://openai.com/index/openai-aws-reinvent-2026",
-    "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://www.salesforceben.com/state-of-salesforce-development-claude-code-overtook-copilot-tech-debt-didnt-budge/"
    ],
    "rounds": [
     {
      "draft": {
-      "headline": "Salesforce Launches Missionforce Foundry as OpenAI Expands AWS Partnership",
+      "headline": "Daily digest on AI controls and developer tool adoption trends.",
       "stories": [
        {
         "story_id": 1,
         "tag": "AI RADAR",
-        "title": "OpenAI and AWS Expand Partnership with Bedrock Integrations and Credits",
-        "text": "Amazon Bedrock Managed Agents for OpenAI is available in public preview for long-context tasks. OpenAI offers up to $25 million in AWS credits to eligible essential services customers, giving up to $50,000 per customer expiring on March 31, 2027. GPT-6.2 Cyber is planned for Bedrock with stronger performance on cyber tasks.",
-        "why_it_matters": "Identify eligible essential services clients who can apply for AWS credits to support AI agent deployments."
+        "title": "Google Introduces Opt-Out Control for Search AI Training",
+        "text": "Google is introducing a new control for Search Services History to let users opt out of AI training. Users can keep Search Services History enabled while opting out of using future activity for generative AI model training. The new setting is planned to roll out globally over the coming months across Google Search, Maps, and Shopping.",
+        "why_it_matters": "Review client privacy requirements to determine if this upcoming control affects their data governance policies."
        },
        {
         "story_id": 2,
-        "tag": "SF RELEASE",
-        "title": "Salesforce Launches Missionforce Foundry for Government and Regulated Industries",
-        "text": "Salesforce launched Missionforce Foundry on December 1, 2026, as a sovereign platform for government and regulated organizations. Internal testing of an NVIDIA Nemotron 3 Nano Omni model fine-tuned in Missionforce Foundry increased wildfire detection rates from 26% to 88.4%. EMBERPOINT plans to use the SOV-Transcribe-1 model to convert radio traffic into searchable records.",
-        "why_it_matters": "Advise public sector clients on Missionforce Foundry to meet strict sovereignty and custom AI model requirements."
+        "tag": "AI RADAR",
+        "title": "State of Salesforce Development Report Highlights AI Tool Shifts",
+        "text": "Almost 7 in 10 developers now use AI tools daily or regularly, which is up from 49% in 2025 and 30% in 2024. Claude Code has experienced an increase in adoption from 17% in 2025 to 55% in 2026. Technical debt was reported as the most frequently encountered challenge, selected by 51% of respondents.",
+        "why_it_matters": "Factor developer tool preferences and persistent technical debt into your client delivery plans."
        }
       ],
-      "question": "How would you advise a public sector client who wants to evaluate Missionforce Foundry for their data?",
+      "question": "How would you advise a client managing heavy technical debt given the latest developer tool adoption trends?",
+      "quiz": []
+     },
+     "problems": [
+      "story 2 text: the number 10 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Daily digest on AI controls and developer tool adoption trends.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google Introduces Opt-Out Control for Search AI Training",
+        "text": "Google is introducing a new control for Search Services History to let users opt out of AI training. Users can keep Search Services History enabled while opting out of using future activity for generative AI model training. The new setting is planned to roll out globally over the coming months across Google Search, Maps, and Shopping.",
+        "why_it_matters": "Review client privacy requirements to determine if this upcoming control affects their data governance policies."
+       },
+       {
+        "story_id": 2,
+        "tag": "AI RADAR",
+        "title": "State of Salesforce Development Report Highlights AI Tool Shifts",
+        "text": "Almost 7 in 10 developers now use AI tools daily or regularly, which is up from 49% in 2025 and 30% in 2024. Claude Code has experienced an increase in adoption from 17% in 2025 to 55% in 2026. Technical debt was reported as the most frequently encountered challenge, selected by 51% of respondents.",
+        "why_it_matters": "Factor developer tool preferences and persistent technical debt into your client delivery plans."
+       }
+      ],
+      "question": "How would you advise a client managing heavy technical debt given the latest developer tool adoption trends?",
+      "quiz": []
+     },
+     "problems": [
+      "story 2 text: the number 10 is not in the source facts"
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Google is introducing a new control for Search Services History to let users opt out of AI training.",
+       "evidence": "We're rolling out a new model training control for Search Services History."
+      },
+      {
+       "id": "f2",
+       "fact": "Users can keep Search Services History enabled while opting out of using future activity for generative AI model training.",
+       "evidence": "you can keep your Search Services History on and opt out of having your future activity in Search services"
+      },
+      {
+       "id": "f3",
+       "fact": "The affected Search services include Google Search, Maps, and Shopping.",
+       "evidence": "including Google Search, Maps, and Shopping"
+      },
+      {
+       "id": "f4",
+       "fact": "The new setting is planned to roll out globally over the coming months.",
+       "evidence": "This new setting will be rolling out globally over the coming months."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/state-of-salesforce-development-claude-code-overtook-copilot-tech-debt-didnt-budge/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Almost seven in ten developers now use AI tools daily or regularly, which is up from 49% in 2025 and 30% in 2024.",
+       "evidence": "Almost seven in ten developers (69%) now use AI tools daily or regularly, up from 49% in 2025, and 30% in 2024."
+      },
+      {
+       "id": "f2",
+       "fact": "Claude is now utilized by 63% of developers for general work, placing it ahead of ChatGPT at 59%.",
+       "evidence": "Claude is now used by 63% of developers for general work, putting it ahead of ChatGPT at 59%."
+      },
+      {
+       "id": "f3",
+       "fact": "Claude Code has experienced an increase in adoption from 17% in 2025 to 55% in 2026.",
+       "evidence": "Claude Code has jumped from 17% adoption in 2025 to 55% in 2026, while GitHub Copilot has fallen from 37% to 26%."
+      },
+      {
+       "id": "f4",
+       "fact": "Technical debt was reported as the most frequently encountered challenge, selected by 51% of respondents.",
+       "evidence": "Technical debt was once again the most frequently reported challenge, selected by 51% of respondents."
+      },
+      {
+       "id": "f5",
+       "fact": "Regarding career satisfaction, 74% of respondents stated they were satisfied or somewhat satisfied with their careers, compared to 67% in 2025.",
+       "evidence": "This year, 74% of respondents said they were satisfied or somewhat satisfied with their careers, up from 67% in 2025."
+      },
+      {
+       "id": "f6",
+       "fact": "A total of 97% of respondents reported doing at least some work with technologies outside of Salesforce.",
+       "evidence": "In our survey, 97% of respondents said they do at least some work with technologies outside Salesforce, and, on average, 38% of their work involves other technologies."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Updates on document conversion models and new nonprofit fundraising agents.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Compact Vision-Language Models for Document Conversion",
+        "text": "IBM released Granite Docling V2 models to convert pages into structured documents in a single step. Granite Docling V2 2B delivers top accuracy across benchmarks and page layouts. Granite Docling V2 500M achieves close accuracy at 18.49 pages per second on one H100.",
+        "why_it_matters": "Evaluate these open Apache 2.0 models for client document processing pipelines where high-speed conversion is required."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "New Purpose-Built Fundraising Agents for Nonprofits",
+        "text": "Salesforce added three fundraising agents to help nonprofits address donor retention challenges. Donor Engagement Agent compiles instant donor pre-meeting briefs covering history and propensity to give. Donor Support Agent and Applicant and Grantee Support Agent provide 24/7 natural language support inside portals.",
+        "why_it_matters": "Propose these generally available agents to nonprofit clients to automate donor follow-ups and reduce routine support overhead."
+       }
+      ],
+      "question": "How would you advise a nonprofit client on implementing the new Donor Engagement Agent to improve donor retention?",
       "quiz": []
      },
      "problems": []
@@ -34,68 +158,73 @@
    ],
    "fact_sheets": [
     {
-     "url": "https://openai.com/index/openai-aws-reinvent-2026",
+     "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
      "facts": [
       {
        "id": "f1",
-       "fact": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks.",
-       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks."
+       "fact": "IBM published the article about Granite Docling V2 on November 30, 2026.",
+       "evidence": "Enterprise Article Published November 30, 2026 Upvote 31"
       },
       {
        "id": "f2",
-       "fact": "GPT-6.2 Cyber is planned to come soon to Bedrock with stronger performance on cyber tasks and more efficient token use.",
-       "evidence": "GPT‑6.2 Cyber is coming soon to Bedrock, with stronger performance on cyber tasks and more efficient token use."
+       "fact": "Granite Docling V2 consists of two compact, open models that convert pages into structured documents in a single step.",
+       "evidence": "Today the Docling team at IBM is releasing Granite Docling V2: two compact, open models that turn any page into a complete, structured document in a single step"
       },
       {
        "id": "f3",
-       "fact": "OpenAI is offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries.",
-       "evidence": "To help teams get started with Daybreak⁠, we’re offering up to $25 million in OpenAI-funded AWS credits to eligible AWS customers in essential services industries."
+       "fact": "The Granite Docling V2 2B model provides the highest accuracy across ten benchmarks and the best page layout.",
+       "evidence": "Granite Docling V2 2B: our most accurate model, with the highest accuracy across ten benchmarks and the best page layout."
       },
       {
        "id": "f4",
-       "fact": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock, expiring on March 31, 2027.",
-       "evidence": "Each eligible customer can receive $50,000 in credits toward qualifying Daybreak models on Amazon Bedrock. Credits expire March 31, 2027."
+       "fact": "The Granite Docling V2 500M model achieves close accuracy at 18.49 pages per second on one H100.",
+       "evidence": "Granite Docling V2 500M: close behind in accuracy at 18.49 pages per second on one H100."
       },
       {
        "id": "f5",
-       "fact": "OpenAI made it easier for companies to purchase ChatGPT Enterprise through AWS Marketplace last month.",
-       "evidence": "Last month, we made it easier for companies to buy ChatGPT Enterprise through AWS Marketplace."
+       "fact": "Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy faster in Docling for IBM watsonx and Docling for IBM watsonx Software.",
+       "evidence": "Granite Docling V2 2B Flash and 500M Flash deliver the same accuracy, faster, in Docling for IBM watsonx and Docling for IBM watsonx Software."
+      },
+      {
+       "id": "f6",
+       "fact": "Both models are open under the Apache 2.0 license.",
+       "evidence": "Both models are open under the Apache 2.0 license and run with Hugging Face Transformers"
       }
      ],
      "dropped": []
     },
     {
-     "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+     "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
      "facts": [
       {
        "id": "f1",
-       "fact": "On December 1, 2026, Salesforce launched Missionforce Foundry as a new sovereign platform for government and regulated organizations.",
-       "evidence": "SAN FRANCISCO and WASHINGTON, December 1, 2026 — Salesforce, the world’s #1 CRM, today launched Missionforce Foundry, a new sovereign platform from Missionforce"
+       "fact": "Salesforce is adding three fundraising agents to its portfolio of nonprofit agents to help address donor retention challenges.",
+       "evidence": "Salesforce is adding three fundraising agents to its portfolio of nonprofit agents."
       },
       {
        "id": "f2",
-       "fact": "Salesforce announced an expanded collaboration with NVIDIA to integrate CUDA-X libraries and enhanced NVIDIA Nemotron open models into Missionforce Foundry.",
-       "evidence": "Salesforce also announced an expanded collaboration with NVIDIA today to integrate enhanced NVIDIA Nemotron open models and CUDA-X™ libraries into Missionforce Foundry"
+       "fact": "Nearly 81% of first-time donors never give again because post-campaign follow-up buries lean teams in spreadsheets and routine receipt emails.",
+       "evidence": "nearly 81% of first-time donors never give again, largely because post-campaign follow-up buries lean teams in spreadsheets and routine receipt emails"
       },
       {
        "id": "f3",
-       "fact": "In internal testing, fine-tuning an NVIDIA Nemotron 3 Nano Omni wildfire detection model in Missionforce Foundry increased its detection rate from 26% to 88.4%.",
-       "evidence": "In internal testing, its detection rate rose from 26% to 88.4%, a 3.4x improvement, with no increase in false positives."
+       "fact": "The Donor Engagement Agent compiles an instant, scannable donor pre-meeting brief covering propensity to give, giving history, recent touchpoints, and current relationship status.",
+       "evidence": "This agent compiles an instant, scannable donor pre-meeting brief for fundraisers that covers propensity to give, giving history, recent touchpoints, and current relationship status."
       },
       {
        "id": "f4",
-       "fact": "Wildfire intelligence company EMBERPOINT is exploring the use of Missionforce Foundry to integrate data signals and optimize response operations.",
-       "evidence": "EMBERPOINT, a wildfire intelligence company built to give first responders an operational advantage, is exploring use of Missionforce Foundry to integrate data signals"
+       "fact": "The Donor Support Agent provides 24/7 support in real time and natural language inside a donor portal to handle routine account upkeep.",
+       "evidence": "This agent provides support 24/7 in real time and natural language right within a donor portal, resolving everyday requests"
       },
       {
        "id": "f5",
-       "fact": "Planned capabilities for EMBERPOINT include a real-time interactive map showing how response teams and assets are deployed in the field.",
-       "evidence": "Planned capabilities include a real-time, interactive map of how response teams and assets are deployed in the field, giving leaders a complete view of operations."
+       "fact": "The Applicant and Grantee Support Agent answers applicant and grantee questions 24/7 using verified program guidelines inside a foundation’s grantmaking portal.",
+       "evidence": "Embedded directly inside a foundation’s grantmaking portal, this agent answers applicant and grantee questions 24/7 using verified program guidelines"
       },
       {
        "id": "f6",
-       "fact": "EMBERPOINT will use Missionforce's new open-weight voice model, SOV-Transcribe-1, to convert radio traffic into a searchable record.",
-       "evidence": "EMBERPOINT will use Missionforce’s new open-weight voice model, SOV-Transcribe-1, to turn radio traffic into a searchable record, helping reduce the risk that critical information is lost."
+       "fact": "More than 65,700 nonprofits worldwide run on Salesforce technology for free or at a steep discount through the Power of Us Program.",
+       "evidence": "more than 65,700 nonprofits worldwide run on Salesforce technology for free or at a steep discount through the Power of Us Program"
       }
      ],
      "dropped": []
@@ -103,9 +232,7 @@
    ]
   }
  ],
- "feed_errors": [
-  "Salesforce Ben: HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
- ],
+ "feed_errors": [],
  "kind": "story",
  "reason": "",
  "message": {
@@ -140,20 +267,20 @@
        "items": [
         {
          "type": "TextBlock",
-         "text": "[AI RADAR] OpenAI and AWS Expand Partnership with Bedrock Integrations and Credits",
+         "text": "[AI RADAR] Compact Vision-Language Models for Document Conversion",
          "wrap": true,
          "weight": "Bolder",
          "color": "Good"
         },
         {
          "type": "TextBlock",
-         "text": "- Amazon Bedrock Managed Agents for OpenAI is available in public preview for long-context tasks.\n- OpenAI offers up to $25 million in AWS credits to eligible essential services customers, giving up to $50,000 per customer expiring on March 31, 2027.\n- GPT-6.2 Cyber is planned for Bedrock with stronger performance on cyber tasks.",
+         "text": "- IBM released Granite Docling V2 models to convert pages into structured documents in a single step.\n- Granite Docling V2 2B delivers top accuracy across benchmarks and page layouts.\n- Granite Docling V2 500M achieves close accuracy at 18.49 pages per second on one H100.",
          "wrap": true,
          "spacing": "Small"
         },
         {
          "type": "TextBlock",
-         "text": "**Client Impact:** Identify eligible essential services clients who can apply for AWS credits to support AI agent deployments.",
+         "text": "**Client Impact:** Evaluate these open Apache 2.0 models for client document processing pipelines where high-speed conversion is required.",
          "wrap": true,
          "spacing": "Small",
          "isSubtle": true
@@ -164,8 +291,8 @@
          "actions": [
           {
            "type": "Action.OpenUrl",
-           "title": "Read on OpenAI News",
-           "url": "https://openai.com/index/openai-aws-reinvent-2026"
+           "title": "Read on Hugging Face Blog",
+           "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
           }
          ]
         }
@@ -178,20 +305,20 @@
        "items": [
         {
          "type": "TextBlock",
-         "text": "[SF RELEASE] Salesforce Launches Missionforce Foundry for Government and Regulated Industries",
+         "text": "[AGENTFORCE] New Purpose-Built Fundraising Agents for Nonprofits",
          "wrap": true,
          "weight": "Bolder",
          "color": "Accent"
         },
         {
          "type": "TextBlock",
-         "text": "- Salesforce launched Missionforce Foundry on December 1, 2026, as a sovereign platform for government and regulated organizations.\n- Internal testing of an NVIDIA Nemotron 3 Nano Omni model fine-tuned in Missionforce Foundry increased wildfire detection rates from 26% to 88.4%.\n- EMBERPOINT plans to use the SOV-Transcribe-1 model to convert radio traffic into searchable records.",
+         "text": "- Salesforce added three fundraising agents to help nonprofits address donor retention challenges.\n- Donor Engagement Agent compiles instant donor pre-meeting briefs covering history and propensity to give.\n- Donor Support Agent and Applicant and Grantee Support Agent provide 24/7 natural language support inside portals.",
          "wrap": true,
          "spacing": "Small"
         },
         {
          "type": "TextBlock",
-         "text": "**Client Impact:** Advise public sector clients on Missionforce Foundry to meet strict sovereignty and custom AI model requirements.",
+         "text": "**Client Impact:** Propose these generally available agents to nonprofit clients to automate donor follow-ups and reduce routine support overhead.",
          "wrap": true,
          "spacing": "Small",
          "isSubtle": true
@@ -203,7 +330,7 @@
           {
            "type": "Action.OpenUrl",
            "title": "Read on Salesforce News",
-           "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+           "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
           }
          ]
         }
@@ -216,7 +343,7 @@
        "items": [
         {
          "type": "TextBlock",
-         "text": "💬 How would you advise a public sector client who wants to evaluate Missionforce Foundry for their data?",
+         "text": "💬 How would you advise a nonprofit client on implementing the new Donor Engagement Agent to improve donor retention?",
          "wrap": true,
          "weight": "Bolder"
         }
