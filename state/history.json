@@ -651,6 +651,93 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-03",
+   "weekday": 3,
+   "kind": "story",
+   "reason": "",
+   "headline": "Salesforce and OpenAI expand integration features for workflows",
+   "stories": [
+    {
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+     "source": "OpenAI News",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "The enhanced Salesforce plugin is currently available in beta in ChatGPT.",
+       "evidence": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information"
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+       "evidence": "Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers."
+      },
+      {
+       "id": "f3",
+       "fact": "OpenAI and Salesforce have been building together since the year 2023.",
+       "evidence": "OpenAI and Salesforce have been building together since 2023."
+      },
+      {
+       "id": "f4",
+       "fact": "Slack Voice is powered by OpenAI's GPT-Live models to let people converse with Slackbot.",
+       "evidence": "Slack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot"
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce will join OpenAI's Daybreak program as both a partner and a customer.",
+       "evidence": "Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance"
+      },
+      {
+       "id": "f6",
+       "fact": "The separate Tableau plugin is available now with new features coming soon.",
+       "evidence": "the separate Tableau plugin⁠(opens in a new window) in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics."
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+     "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+     "source": "Salesforce News",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce and OpenAI announced ChatGPTforce on December 2, 2026, bringing Salesforce directly into ChatGPT.",
+       "evidence": "SAN FRANCISCO, December 2, 2026 — Salesforce (NYSE:CRM) and OpenAI today announced ChatGPTforce, an expanded partnership that brings Salesforce, the #1 AI CRM, directly into ChatGPT"
+      },
+      {
+       "id": "f2",
+       "fact": "Data 360 is available today to enable marketers to share online and offline conversion signals with OpenAI.",
+       "evidence": "Available today, Data 360 enables marketers to share online and offline conversion signals, including purchases, with OpenAI, helping improve ad targeting and campaign performance."
+      },
+      {
+       "id": "f3",
+       "fact": "The enhanced Salesforce in ChatGPT plugin is available now and adds hands-free voice and new skills for Sales Cloud, Revenue Cloud and Marketing Cloud.",
+       "evidence": "Enhanced Salesforce in ChatGPT plugin: Available now. Adds hands-free voice and new skills for Sales Cloud, Revenue Cloud and Marketing Cloud."
+      },
+      {
+       "id": "f4",
+       "fact": "The Tableau in ChatGPT plugin is available now in the ChatGPT Plugin Directory, with new features coming soon.",
+       "evidence": "Tableau in ChatGPT plugin: Available now. Available in the ChatGPT Plugin Directory. New features coming soon."
+      },
+      {
+       "id": "f5",
+       "fact": "MuleSoft MCP Bridge for ChatGPT is available now to turn existing APIs into governed MCP connections.",
+       "evidence": "MuleSoft MCP Bridge for ChatGPT. Available now. Businesses are able to turn their existing APIs into governed MCP connections that can connect with ChatGPT."
+      },
+      {
+       "id": "f6",
+       "fact": "Voice in Slackbot is coming soon and is planned to roll out to eligible Slack workspaces in early 2027.",
+       "evidence": "Voice in Slackbot: Coming soon. Rolling out to eligible Slack workspaces early 2027."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }

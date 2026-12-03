@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-03",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce and OpenAI expand integration features for workflows",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "OpenAI and Salesforce expand partnership for workflows",
+        "text": "OpenAI and Salesforce expanded their partnership to bring Salesforce workflows to ChatGPT. Salesforce developers and knowledge workers will receive access to ChatGPT Enterprise and Codex. Slack Voice is powered by OpenAI GPT-Live models for Slackbot conversations.",
+        "why_it_matters": "Test these new beta features in a sandbox to understand how they impact client workflow automations."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce and OpenAI introduce ChatGPTforce",
+        "text": "Salesforce and OpenAI announced ChatGPTforce on December 2, 2026. Data 360 is available today for marketers to share conversion signals. MuleSoft MCP Bridge for ChatGPT is available now to turn APIs into governed MCP connections.",
+        "why_it_matters": "Review the new plugins and bridge connections in client orgs to plan potential integration updates."
+       }
+      ],
+      "question": "Who will try this in a sandbox and share what they find?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "The enhanced Salesforce plugin is currently available in beta in ChatGPT.",
+       "evidence": "With the enhanced Salesforce plugin now in beta, go-to-market teams can talk through customer information"
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers.",
+       "evidence": "Salesforce will make ChatGPT Enterprise and Codex available to all of its developers and knowledge workers."
+      },
+      {
+       "id": "f3",
+       "fact": "OpenAI and Salesforce have been building together since the year 2023.",
+       "evidence": "OpenAI and Salesforce have been building together since 2023."
+      },
+      {
+       "id": "f4",
+       "fact": "Slack Voice is powered by OpenAI's GPT-Live models to let people converse with Slackbot.",
+       "evidence": "Slack Voice, powered by OpenAI’s GPT‑Live models, will let everyone have a conversation with Slackbot"
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce will join OpenAI's Daybreak program as both a partner and a customer.",
+       "evidence": "Salesforce will join OpenAI’s Daybreak program as a partner and customer to further enhance"
+      },
+      {
+       "id": "f6",
+       "fact": "The separate Tableau plugin is available now with new features coming soon.",
+       "evidence": "the separate Tableau plugin⁠(opens in a new window) in ChatGPT to explore trusted Tableau data, create and refine visualizations, and publish them back to Tableau for secure, shareable analytics."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce and OpenAI announced ChatGPTforce on December 2, 2026, bringing Salesforce directly into ChatGPT.",
+       "evidence": "SAN FRANCISCO, December 2, 2026 — Salesforce (NYSE:CRM) and OpenAI today announced ChatGPTforce, an expanded partnership that brings Salesforce, the #1 AI CRM, directly into ChatGPT"
+      },
+      {
+       "id": "f2",
+       "fact": "Data 360 is available today to enable marketers to share online and offline conversion signals with OpenAI.",
+       "evidence": "Available today, Data 360 enables marketers to share online and offline conversion signals, including purchases, with OpenAI, helping improve ad targeting and campaign performance."
+      },
+      {
+       "id": "f3",
+       "fact": "The enhanced Salesforce in ChatGPT plugin is available now and adds hands-free voice and new skills for Sales Cloud, Revenue Cloud and Marketing Cloud.",
+       "evidence": "Enhanced Salesforce in ChatGPT plugin: Available now. Adds hands-free voice and new skills for Sales Cloud, Revenue Cloud and Marketing Cloud."
+      },
+      {
+       "id": "f4",
+       "fact": "The Tableau in ChatGPT plugin is available now in the ChatGPT Plugin Directory, with new features coming soon.",
+       "evidence": "Tableau in ChatGPT plugin: Available now. Available in the ChatGPT Plugin Directory. New features coming soon."
+      },
+      {
+       "id": "f5",
+       "fact": "MuleSoft MCP Bridge for ChatGPT is available now to turn existing APIs into governed MCP connections.",
+       "evidence": "MuleSoft MCP Bridge for ChatGPT. Available now. Businesses are able to turn their existing APIs into governed MCP connections that can connect with ChatGPT."
+      },
+      {
+       "id": "f6",
+       "fact": "Voice in Slackbot is coming soon and is planned to roll out to eligible Slack workspaces in early 2027.",
+       "evidence": "Voice in Slackbot: Coming soon. Rolling out to eligible Slack workspaces early 2027."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Thursday, 03 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] OpenAI and Salesforce expand partnership for workflows",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- OpenAI and Salesforce expanded their partnership to bring Salesforce workflows to ChatGPT.\n- Salesforce developers and knowledge workers will receive access to ChatGPT Enterprise and Codex.\n- Slack Voice is powered by OpenAI GPT-Live models for Slackbot conversations.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Test these new beta features in a sandbox to understand how they impact client workflow automations.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce and OpenAI introduce ChatGPTforce",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce and OpenAI announced ChatGPTforce on December 2, 2026.\n- Data 360 is available today for marketers to share conversion signals.\n- MuleSoft MCP Bridge for ChatGPT is available now to turn APIs into governed MCP connections.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review the new plugins and bridge connections in client orgs to plan potential integration updates.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Who will try this in a sandbox and share what they find?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
