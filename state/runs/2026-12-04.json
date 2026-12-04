@@ -1,0 +1,657 @@
+{
+ "date": "2026-12-04",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Gemini API updates prompt controls and Salesforce details agent release dates",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Gemini API Adds Mid-Conversation System Instructions",
+        "text": "Mid-conversation system instruction and tool changes are available in preview in the Gemini API via the Interactions API. Developers can send 1 system_input step per turn directly before user_input containing text content or tool updates. Updating function tools via added_tools and removed_tools is supported, but MCP server tools are not supported.",
+        "why_it_matters": "Architects designing custom AI integrations should evaluate how dynamic prompt updates optimize context overhead in complex agent workflows."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce Outlines Agent Availability Schedule and Action Allowances",
+        "text": "Personal agents and agent registration are scheduled to go generally available on December 8. Salesforce in Claude is targeted for general availability on December 14. Core and Advanced editions include 10 times the agent action allowance of Enterprise and Unlimited editions, while Max includes 25 times.",
+        "why_it_matters": "Consultants should review client edition tiers and upcoming feature target dates to properly scope agent action usage and delivery timelines."
+       }
+      ],
+      "question": "Have you submitted today's Friday quiz before answers and scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "When is Salesforce in Claude targeted for general availability?",
+        "options": [
+         "December 8",
+         "December 14",
+         "January 21"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What detection rate was achieved after fine-tuning the NVIDIA Nemotron 3 Nano Omni model in Missionforce Foundry?",
+        "options": [
+         "26%",
+         "65.7%",
+         "88.4%"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How many pages per second does the Granite Docling V2 500M model achieve on 1 H100?",
+        "options": [
+         "18.49",
+         "26",
+         "200"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "quiz 2: the number 65.7 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Gemini API preview features and Salesforce agent availability dates",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Gemini API Adds Preview Support for Mid-Conversation Instructions",
+        "text": "Mid-conversation system instruction and tool changes are available in preview in the Gemini API via the Interactions API. Developers can send 1 system_input step per turn directly before user_input containing text or tool updates. Updating function tools is supported, but MCP server tools are not supported.",
+        "why_it_matters": "Architects should plan AI integrations around supported function tool updates while keeping unsupported MCP server tools out of scope."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce Announces Availability Dates and Action Allowances for Agents",
+        "text": "Personal agents and agent registration are scheduled to go generally available on December 8. Salesforce in Claude is targeted for general availability on December 14. Core and Advanced editions include 10 times the agent action allowance of Enterprise and Unlimited editions, while Max includes 25 times.",
+        "why_it_matters": "Consultants should review client org edition tiers and upcoming availability dates to scope agent usage and release plans."
+       }
+      ],
+      "question": "Have you submitted your Friday quiz responses before the answers and scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "When is Salesforce in Claude targeted for general availability?",
+        "options": [
+         "December 8",
+         "December 14",
+         "January 21"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What detection rate was achieved after fine-tuning the NVIDIA Nemotron 3 Nano Omni model in Missionforce Foundry?",
+        "options": [
+         "26%",
+         "81%",
+         "88.4%"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "How many pages per second does the Granite Docling V2 500M model achieve on 1 H100?",
+        "options": [
+         "18.49",
+         "26",
+         "200"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 1 ('When is Salesforce in Claude targeted for general availability?') uses facts from the current story instead of the allowed EARLIER FACTS."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Mid-conversation system instruction and tool changes are available in preview in the Gemini API via the Interactions API.",
+       "evidence": "Today, mid-conversation system instruction and tool changes are available in preview in the Gemini API through the Interactions API."
+      },
+      {
+       "id": "f2",
+       "fact": "Mid-conversation system instructions are available in public preview across all Gemini 4 models through the v1beta endpoint in the Interactions API.",
+       "evidence": "Mid-conversation system instructions are available in public preview across all Gemini 4 models in the Interactions API (through v1beta endpoint), in the Gemini API."
+      },
+      {
+       "id": "f3",
+       "fact": "Support for mid-conversation system instructions on the Gemini Enterprise Agent Platform is planned to come soon.",
+       "evidence": "Support for Gemini Enterprise Agent Platform to come soon."
+      },
+      {
+       "id": "f4",
+       "fact": "Updating function tools via added_tools and removed_tools is currently supported, but MCP server tools are not supported.",
+       "evidence": "Only updating function tools via added_tools and removed_tools is currently supported and not MCP server tools."
+      },
+      {
+       "id": "f5",
+       "fact": "When a single step includes both fields, the API processes removed_tools before added_tools to replace a tool definition in place.",
+       "evidence": "When a single step includes both fields, the API processes removed_tools before added_tools, letting you replace a tool definition in place."
+      },
+      {
+       "id": "f6",
+       "fact": "Mid-conversation system instructions carry no separate fee, and tokens in system_input steps are billed at standard input token rates.",
+       "evidence": "Mid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call."
+      },
+      {
+       "id": "f7",
+       "fact": "Developers can send one system_input step per turn directly before user_input containing text content, tool updates, or both.",
+       "evidence": "You can send one system_input step per turn directly before user_input, containing text content, tool updates, or both."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "In July, Salesforce launched its Headless 360 MCP server in beta to everyone.",
+       "evidence": "in July we launched our Headless 360 MCP server in beta, available to everyone."
+      },
+      {
+       "id": "f2",
+       "fact": "Personal agents and agent registration are scheduled to go generally available on December 8.",
+       "evidence": "December 8: Personal agents and agent registration go GA, with included capacity and baseline security."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce in Claude is targeted for general availability on December 14.",
+       "evidence": "December 14: Salesforce in Claude is targeted for GA."
+      },
+      {
+       "id": "f4",
+       "fact": "Premium Agentic Security is targeted for general availability on January 21.",
+       "evidence": "January 21: Premium Agentic Security is targeted to GA."
+      },
+      {
+       "id": "f5",
+       "fact": "Enterprise and partner agents are targeted to go generally available in February.",
+       "evidence": "February: Enterprise and partner agents are targeted go GA."
+      },
+      {
+       "id": "f6",
+       "fact": "Core and Advanced editions include 10 times the agent action allowance of Enterprise and Unlimited editions, while Max includes 25 times.",
+       "evidence": "Core and Advanced include 10 times the allowance of Enterprise and Unlimited, and Max includes 25 times."
+      },
+      {
+       "id": "f7",
+       "fact": "Across the 1,000 most active MCP beta customers, a typical user takes fewer than 200 agent actions a month.",
+       "evidence": "Across our 1,000 most active MCP beta customers, the typical user takes fewer than 200 agent actions a month."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://openai.com/business/customer-stories/intuit",
+    "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce launches new agent features while Intuit co-develops NightFalcon",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "SECURITY",
+        "title": "Intuit and OpenAI build NightFalcon security system",
+        "text": "Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system using OpenAI models. NightFalcon evaluates how business rules and permissions operate across services and repositories to link potential vulnerabilities to affected workflows. In Intuit's deployment, 87% of findings were confirmed vulnerabilities that were fixed.",
+        "why_it_matters": "Teams can leverage AI code graph mapping to identify permission gaps and authorization flaws in client applications."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce introduces Agent Identity and Agent Memory capabilities",
+        "text": "On December 3, 2026, Salesforce introduced Agent Identity and Agent Memory as 2 new agent infrastructure capabilities. Agent Memory, Intelligent Context, Salesforce Catalog, and Context Assembly are generally available now. Agent Identity and Scoped Access with Headless Toolkit is generally available December 8.",
+        "why_it_matters": "Architects should incorporate generally available context capabilities today and prepare delivery plans for identity controls releasing December 8."
+       }
+      ],
+      "question": "Have you submitted your Friday quiz answers before scores drop Saturday morning?",
+      "quiz": [
+       {
+        "q": "In internal benchmarks, what task success increase did Agent Memory demonstrate?",
+        "options": [
+         "22%",
+         "32%",
+         "67%"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Under which open license are both Granite Docling V2 models released?",
+        "options": [
+         "MIT",
+         "Apache 2.0",
+         "GPLv3"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "What proportion of first-time nonprofit donors never give again?",
+        "options": [
+         "Nearly 81%",
+         "32%",
+         "67%"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 1 ('In internal benchmarks, what task success increase did Agent Memory demonstrate?') relies on facts from the current story sheet rather than EARLIER FACTS."
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Salesforce launches new agent capabilities while Intuit co-develops NightFalcon",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "SECURITY",
+        "title": "Intuit and OpenAI build NightFalcon security system",
+        "text": "Intuit and OpenAI collaborated to build NightFalcon, an open-source AI-powered security-review system using OpenAI models available through Daybreak Red and Daybreak Blue. NightFalcon evaluates how business rules and permissions operate across services to link potential vulnerabilities to affected workflows. In Intuit's deployment of NightFalcon, 87% of findings were confirmed vulnerabilities that were fixed.",
+        "why_it_matters": "Review security practices and consider code graph analysis to identify authorization gaps in client integrations."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce introduces Agent Identity and Agent Memory capabilities",
+        "text": "On December 3, 2026, Salesforce introduced Agent Identity and Agent Memory as 2 new agent infrastructure capabilities. Agent Memory, Intelligent Context, Salesforce Catalog, and Context Assembly are generally available now. Agent Identity and Scoped Access with Headless Toolkit for third-party agents working on behalf of an individual employee is generally available December 8.",
+        "why_it_matters": "Plan client agent rollouts using the generally available context tools while preparing for security governance capabilities coming December 8."
+       }
+      ],
+      "question": "Have you submitted your Friday quiz before scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "How much in credits can eligible AWS customers receive toward qualifying Daybreak models on Amazon Bedrock?",
+        "options": [
+         "$50,000",
+         "$25 million",
+         "$100,000"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Under which open license are the Granite Docling V2 models released?",
+        "options": [
+         "Apache 2.0",
+         "MIT",
+         "GPLv3"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "What proportion of first-time nonprofit donors never give again according to Salesforce findings?",
+        "options": [
+         "50%",
+         "Nearly 81%",
+         "32%"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "problems": [
+      "quiz 1: the number 100000 is not in the source facts",
+      "quiz 3: the number 50 is not in the source facts"
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/business/customer-stories/intuit",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Intuit and OpenAI collaborated to build NightFalcon, an AI-powered security-review system using OpenAI models available through Daybreak Red and Daybreak Blue.",
+       "evidence": "Together, they built NightFalcon, an AI-powered security-review system that uses a combination of OpenAI models available through Daybreak Red and Daybreak Blue."
+      },
+      {
+       "id": "f2",
+       "fact": "NightFalcon evaluates how business rules and permissions operate across services and repositories to link potential vulnerabilities to affected workflows.",
+       "evidence": "It reviews how business rules and permissions hold up across services and repositories, connecting potential vulnerabilities to the workflows they affect so engineers can validate and fix them."
+      },
+      {
+       "id": "f3",
+       "fact": "In Intuit's own deployment of NightFalcon, 87% of findings were confirmed vulnerabilities that were fixed, with the remainder classified as benign.",
+       "evidence": "In its own use of NightFalcon, Intuit reports that 87% of the system’s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign."
+      },
+      {
+       "id": "f4",
+       "fact": "The security review process begins by mapping an application's services, data, and workflows in a code graph.",
+       "evidence": "NightFalcon starts by mapping how an application’s services, data, and workflows connect in a code graph."
+      },
+      {
+       "id": "f5",
+       "fact": "At Intuit, the most common NightFalcon findings were authorization gaps at about 3 in 10, excessive permissions at nearly 2 in 10, and missing authentication at about 1 in 7.",
+       "evidence": "The most common findings were authorization gaps (about 3 in 10), excessive permissions (nearly 2 in 10), and missing authentication (about 1 in 7)."
+      }
+     ],
+     "dropped": [
+      "f6: evidence not found in article"
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "On December 3, 2026, Salesforce introduced Agent Identity and Agent Memory as two new agent infrastructure capabilities.",
+       "evidence": "SAN FRANCISCO, December 3, 2026 — Salesforce (NYSE: CRM), the world’s #1 AI CRM, today introduced Agent Identity and Agent Memory, two new agent infrastructure capabilities."
+      },
+      {
+       "id": "f2",
+       "fact": "Enterprises expect the number of AI agents they run to grow by 67% over the next two years.",
+       "evidence": "Enterprises expect the number of AI agents they run to grow 67% over the next two years, yet half of today’s agents operate in silos."
+      },
+      {
+       "id": "f3",
+       "fact": "In internal benchmarks, Agent Memory demonstrated a 32% increase in task success and a 22% increase in cost savings.",
+       "evidence": "In internal benchmarks, Agent Memory demonstrated a 32% increase in task success and a 22% increase in cost savings."
+      },
+      {
+       "id": "f4",
+       "fact": "Agent Memory powers Agentforce Coworker, which has delivered context for about 80,000 conversations across 36,000 monthly active users since September.",
+       "evidence": "Since going live in September, it has delivered conversation context for about 80,000 conversations across Coworker’s 36,000 monthly active users."
+      },
+      {
+       "id": "f5",
+       "fact": "Agent Memory, Intelligent Context, Salesforce Catalog, and Context Assembly are generally available now.",
+       "evidence": "Agent Memory, Intelligent Context, Salesforce Catalog, and Context Assembly are generally available now."
+      },
+      {
+       "id": "f6",
+       "fact": "Agent Identity and Scoped Access with Headless Toolkit for third-party agents working on behalf of an individual employee is generally available December 8.",
+       "evidence": "Agent Identity and Scoped Access, with Headless Toolkit for third-party agents working on behalf of an individual employee, is generally available December 8."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://huggingface.co/blog/qwen4",
+    "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Agentforce Voice scaling insights and Qwen 4 AI model release",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Qwen 4 delivers natively multimodal intelligence across open ecosystems",
+        "text": "Qwen4-35B-A3B is a natively multimodal Mixture-of-Experts model with ~35B main parameters and ~56B total parameters. Day-0 ecosystem support shipped across transformers, llama.cpp, vLLM, and Inference Endpoints. Reasoning effort can be set directly using 4 values: \"xhigh\", \"high\", \"low\", or \"off\".",
+        "why_it_matters": "Architects should review Qwen 4 deployment options when designing flexible, multi-modal AI solutions for clients."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Writing less code accelerates Agentforce Voice deployments by ten times",
+        "text": "Deployment cycles for Agentforce Voice decreased from 5 or 6 months to weeks as live customers grew to over 130. Salesforce's Agentforce Testing Center validates agents using generated scenarios, behavioral checks, and action verification. Customers consistently felt comfortable approving deployments when test suite results approached a 95% success rate.",
+        "why_it_matters": "Consultants should leverage automated test suites to validate Agentforce configurations and accelerate client deployment sign-offs."
+       }
+      ],
+      "question": "Submit your responses for today's Friday quiz before answers and scores come out Saturday morning!",
+      "quiz": [
+       {
+        "q": "According to Salesforce, what percentage of first-time donors never give again due to follow-up overhead?",
+        "options": [
+         "50%",
+         "81%",
+         "95%"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When did Salesforce launch Missionforce Foundry as a sovereign platform for government and regulated organizations?",
+        "options": [
+         "November 30, 2026",
+         "December 1, 2026",
+         "December 2, 2026"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Live customer adoption of Salesforce's Agentforce Voice platform recently grew to over how many customers?",
+        "options": [
+         "10",
+         "100",
+         "130"
+        ],
+        "answer": 2
+       }
+      ]
+     },
+     "problems": [
+      "quiz 1: the number 50 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Agentforce Voice scaling insights and Qwen 4 AI model release",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Qwen 4 delivers natively multimodal intelligence across open ecosystems",
+        "text": "Qwen4-35B-A3B is a natively multimodal Mixture-of-Experts model with ~35B main parameters and ~56B total parameters. Day-0 ecosystem support shipped across transformers, llama.cpp, vLLM, and Inference Endpoints. Reasoning effort can be set directly using 4 values: xhigh, high, low, or off.",
+        "why_it_matters": "Consultants should evaluate Qwen 4 when clients require open-source multimodal models with configurable reasoning levels."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Agentforce Voice scaling insights and automated agent testing strategies",
+        "text": "Deployment cycles for Agentforce Voice decreased from 5 or 6 months to weeks as live customers grew to over 130. Salesforce's Agentforce Testing Center validates agents using generated scenarios, behavioral checks, and action verification. Customers consistently felt comfortable approving deployments when test suite results approached a 95% success rate.",
+        "why_it_matters": "Consultants should use automated testing suites to validate Agentforce setups and speed up client deployment sign-offs."
+       }
+      ],
+      "question": "Please submit your answers for today's Friday quiz before scores come out Saturday morning!",
+      "quiz": [
+       {
+        "q": "When did Salesforce launch Missionforce Foundry as a sovereign platform for government and regulated organizations?",
+        "options": [
+         "November 30, 2026",
+         "December 1, 2026",
+         "December 2, 2026"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "According to Salesforce Engineering, live customers on Agentforce Voice grew to over how many?",
+        "options": [
+         "10",
+         "130",
+         "300"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "According to Salesforce, nearly what percentage of first-time donors never give again?",
+        "options": [
+         "26%",
+         "81%",
+         "95%"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 2 ('According to Salesforce Engineering, live customers on Agentforce Voice grew to over how many?') relies on facts from the current story instead of the provided EARLIER FACTS."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://huggingface.co/blog/qwen4",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "Qwen4-35B-A3B is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters, ~3.8B active parameters per token, and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total).",
+       "evidence": "It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token and ~20.5B Per-Layer N-gram Embedding (PLE) parameters (~56B total)."
+      },
+      {
+       "id": "f3",
+       "fact": "Day-0 ecosystem support was shipped across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints.",
+       "evidence": "We collaborated with the Qwen Team to ship day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints."
+      },
+      {
+       "id": "f4",
+       "fact": "Reasoning effort can be set directly using four values: \"xhigh\", \"high\", \"low\", or \"off\".",
+       "evidence": "You can control reasoning effort directly, it takes four values (\"xhigh\", \"high\", \"low\", or \"off”) and defaults to high if no value is provided."
+      },
+      {
+       "id": "f5",
+       "fact": "When running inference on video, the processor samples 2 frames per second and groups consecutive sampled frames into pairs.",
+       "evidence": "For video, the processor samples 2 frames per second and groups consecutive sampled frames into pairs."
+      },
+      {
+       "id": "f6",
+       "fact": "Official mlx-lm support for the language model is coming soon and on its way to the official repository.",
+       "evidence": "mlx-lm support for the language model is on its way to the official repository."
+      },
+      {
+       "id": "f7",
+       "fact": "Three quantized GGUF versions are provided on the Hub, specifically Q4_K_M 4-bit, Q6_K 6-bit, and Q8_0 8-bit.",
+       "evidence": "We ship 3 quantized versions to the Hub, specifically Q4_K_M 4-bit, Q6_K 6-bit and Q8_0 8-bit."
+      }
+     ],
+     "dropped": [
+      "f1: number 35 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "In June 2026, fewer than 10 customers were live on Salesforce's Agentforce Voice platform.",
+       "evidence": "In June 2026, fewer than 10 customers were live."
+      },
+      {
+       "id": "f2",
+       "fact": "Deployment cycles for Agentforce Voice decreased from five or six months to weeks as live customers grew to over 130.",
+       "evidence": "Deployment cycles fell from five or six months to weeks, live customers grew from fewer than 10 to more than 130, and certain issue investigations became approximately 10x faster."
+      },
+      {
+       "id": "f3",
+       "fact": "Some customers created scripts containing 20,000 to 30,000 lines that contained conflicting instructions.",
+       "evidence": "Others assembled scripts containing 20,000 to 30,000 lines, sometimes with contradictory instructions written by different contributors."
+      },
+      {
+       "id": "f4",
+       "fact": "Salesforce’s Agentforce Testing Center validates agents using generated scenarios, behavioral checks, and action verification.",
+       "evidence": "Salesforce’s Agentforce Testing Center helps validate agents through generated scenarios, behavioral checks, and action verification."
+      },
+      {
+       "id": "f5",
+       "fact": "The product team used AI agents to generate 300 to 400 test scenarios covering various conversational situations.",
+       "evidence": "Our product team began using AI agents to generate 300 to 400 test scenarios covering different conversational situations."
+      },
+      {
+       "id": "f6",
+       "fact": "Customers consistently felt comfortable approving deployments when test suite results approached a 95% success rate.",
+       "evidence": "As results approached 95%, customers became more comfortable approving deployments."
+      },
+      {
+       "id": "f7",
+       "fact": "Forward-deployed engineers connected Claude to Salesforce's headless APIs to automate the generation of Agent Script implementations.",
+       "evidence": "They connected Claude to Salesforce’s headless APIs, described the structure of Agent Script, and supplied customer requirements."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "backup",
+ "reason": "no story passed all the checks",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Friday, 04 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[JARGON BUSTER] Quick brush-up: what is an AI agent?",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "An AI agent is an AI that does more than answer a question. It can also take steps toward a goal, like looking something up, filling in a form or sending a message, while people stay in charge of what it is allowed to do.\n\nThink of it like the difference between asking a friend for directions and asking a friend to drive you there.",
+         "wrap": true,
+         "spacing": "Small"
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Where in your day would you let an agent help first?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -738,6 +738,15 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": 4,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "Quick brush-up: what is an AI agent?",
+   "stories": [],
+   "backup_id": "jargon-agent"
   }
  ]
 }
