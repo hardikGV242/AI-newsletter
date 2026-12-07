@@ -747,6 +747,15 @@
    "headline": "Quick brush-up: what is an AI agent?",
    "stories": [],
    "backup_id": "jargon-agent"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": 0,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "Prompts: the two-minute skill",
+   "stories": [],
+   "backup_id": "jargon-prompt"
   }
  ]
 }
