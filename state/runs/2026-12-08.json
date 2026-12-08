@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-08",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "https://www.salesforceben.com/salesforce-connected-apps-are-being-replaced-what-you-need-to-do-now/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce Connected App sunset timeline and a new AI course",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google and Kaggle Open Registration for AI Evaluation Intensive",
+        "text": "Google and Kaggle are launching the free 5-Day AI Evaluation Intensive course planned for January 25 to 29, 2027. Registration for the course is currently open for developers and AI engineers. Platform neutral course materials cover whitepapers, podcasts, codelabs, and benchmarks for repeatable evaluation.",
+        "why_it_matters": "Engineers can apply these platform neutral evaluation skills to systematically test AI models and framework integrations in client orgs."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce Connected Apps Reach End of Support in Summer ‘27",
+        "text": "Salesforce announced that Connected Apps will reach end of support in Summer ‘27. External Client Apps are replacing Connected Apps for external systems connecting to Salesforce. Users have not been able to create new Connected Apps since Spring ‘26.",
+        "why_it_matters": "Delivery teams should audit client orgs and prepare to migrate integrations to External Client Apps before support ends."
+       }
+      ],
+      "question": "Has anyone already used External Client Apps in a client org?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Google and Kaggle are launching the free 5-Day AI Evaluation Intensive course, which is planned to run from January 25 to 29, 2027.",
+       "evidence": "We're teaming up with Kaggle to launch the 5-Day AI Evaluation Intensive, a free course running January 25 to 29, 2027."
+      },
+      {
+       "id": "f2",
+       "fact": "Registration for the 5-Day AI Evaluation Intensive course is currently open.",
+       "evidence": "Google’s new 5-Day AI Evaluation Intensive with Kaggle runs January 25 to 29, 2027, and registration is now open."
+      },
+      {
+       "id": "f3",
+       "fact": "More than 2 million learners have joined previous 5-Day AI Intensive courses with Kaggle.",
+       "evidence": "More than 2 million learners have joined our 5-Day AI Intensive courses with Kaggle."
+      },
+      {
+       "id": "f4",
+       "fact": "The course is intended for developers and AI engineers who want to move from vibe checks to rigorous, repeatable evaluation.",
+       "evidence": "The course is for developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation."
+      },
+      {
+       "id": "f5",
+       "fact": "Each day of the course pairs a whitepaper, companion podcast, and codelab with a case study of a real Kaggle benchmark and a livestream.",
+       "evidence": "Each day of the course pairs a whitepaper, companion podcast and codelab with a case study of a real Kaggle benchmark and a livestream."
+      },
+      {
+       "id": "f6",
+       "fact": "The course material is platform neutral, so skills transfer to any model, framework, or tech stack.",
+       "evidence": "it’s platform neutral, so what you learn transfers to any model, framework, or stack."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/salesforce-connected-apps-are-being-replaced-what-you-need-to-do-now/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce announced that Connected Apps will reach end of support in Summer ‘27 through an upcoming release update.",
+       "evidence": "Salesforce has announced that Connected Apps will reach end of support in Summer ‘27 via the upcoming Migrate All Connected Apps to External Client Apps (release update)."
+      },
+      {
+       "id": "f2",
+       "fact": "External Client Apps are replacing Connected Apps for external systems connecting to Salesforce.",
+       "evidence": "Connected Apps are being replaced by External Client Apps for External Systems to connect to Salesforce."
+      },
+      {
+       "id": "f3",
+       "fact": "Users have not been able to create new Connected Apps since Spring ‘26.",
+       "evidence": "and you haven’t been able to create new ones since Spring ‘26."
+      },
+      {
+       "id": "f4",
+       "fact": "Although Connected Apps will continue to work after reaching end of support, Salesforce will no longer support them or allow cases to be raised for issues.",
+       "evidence": "although these will continue to work as expected, they will no longer be supported, meaning you can not raise a case with Salesforce Support in case of any issues."
+      },
+      {
+       "id": "f5",
+       "fact": "Plans to transition default Salesforce Connected Apps to External Client Apps have not yet been announced.",
+       "evidence": "Plans to move these to External Client Apps have not yet been announced."
+      },
+      {
+       "id": "f6",
+       "fact": "Risk-averse users can manually migrate Dataloader and Salesforce CLI to an External Client App for enhanced security.",
+       "evidence": "If you are more risk-averse, Dataloader and Salesforce CLI can be manually migrated to an External Client App for a more secure posture."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Tuesday, 08 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Google and Kaggle Open Registration for AI Evaluation Intensive",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Google and Kaggle are launching the free 5-Day AI Evaluation Intensive course planned for January 25 to 29, 2027.\n- Registration for the course is currently open for developers and AI engineers.\n- Platform neutral course materials cover whitepapers, podcasts, codelabs, and benchmarks for repeatable evaluation.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Engineers can apply these platform neutral evaluation skills to systematically test AI models and framework integrations in client orgs.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Google AI Blog",
+           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce Connected Apps Reach End of Support in Summer ‘27",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce announced that Connected Apps will reach end of support in Summer ‘27.\n- External Client Apps are replacing Connected Apps for external systems connecting to Salesforce.\n- Users have not been able to create new Connected Apps since Spring ‘26.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Delivery teams should audit client orgs and prepare to migrate integrations to External Client Apps before support ends.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Ben",
+           "url": "https://www.salesforceben.com/salesforce-connected-apps-are-being-replaced-what-you-need-to-do-now/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Has anyone already used External Client Apps in a client org?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
