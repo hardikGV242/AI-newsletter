@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-09",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce Restores Conga Integrations and Google Analytics Adds Ask Advisor",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google Analytics Introduces Ask Advisor Experience in Beta",
+        "text": "Ask Advisor in Google Analytics provides an agentic conversational experience built with Gemini capabilities. Google Analytics offers Ask Advisor in beta for English-language properties to diagnose changes. Users can ask questions about creating audiences or counting data streams.",
+        "why_it_matters": "Advise marketing clients to test Ask Advisor in beta for conversational analytics and audience creation workflows."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Salesforce Restores Conga Connected Apps After Security Remediation",
+        "text": "Salesforce re-enabled connections to Conga connected apps on December 3 following security remediation by Conga. Salesforce disabled the Conga connected app on November 26 after detecting suspicious activity in the credential store. Salesforce directed customers with ongoing issues to contact Conga directly.",
+        "why_it_matters": "Instruct clients experiencing remaining Conga integration issues to submit support tickets directly to Conga."
+       }
+      ],
+      "question": "How would you advise a client who experienced issues during the recent Conga integration shutdown?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities.",
+       "evidence": "Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights."
+      },
+      {
+       "id": "f2",
+       "fact": "Ask Advisor diagnoses changes rather than just reporting them, allowing users to ask follow-up questions.",
+       "evidence": "Ask Advisor diagnoses the change rather than just reporting it, and you can keep asking follow-ups to learn more and more."
+      },
+      {
+       "id": "f3",
+       "fact": "Users can ask Ask Advisor questions such as how to create an audience or how many data streams they have.",
+       "evidence": "If you’re looking ahead toward next year, just ask: \"How do I create an audience?\", or \"How many data streams do I have?\"."
+      },
+      {
+       "id": "f4",
+       "fact": "Ask Advisor is currently available in beta in Google Analytics for English-language properties.",
+       "evidence": "Ask Advisor is available in beta in Google Analytics for English-language properties."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce has re-enabled connections to Conga apps one week after shutting them down over suspected suspicious activity.",
+       "evidence": "Salesforce has re-enabled connections to Conga apps a week after disabling them due to suspected “suspicious activity”."
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce disabled connections to the Conga connected app on November 26 after detecting suspicious activity associated with the app credential store.",
+       "evidence": "On November 26, SF Ben reported that Salesforce had disabled connections to the Conga connected app after spotting “suspicious activity” related to the app credential store."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce stated that it would inform affected customers if any unauthorized access to customer data was discovered.",
+       "evidence": "Salesforce said it would notify affected customers if it found unauthorized access to Salesforce customers’ data."
+      },
+      {
+       "id": "f4",
+       "fact": "In a December 3 post on its Trust Site, Salesforce confirmed that Conga connected apps were re-enabled following security remediation by Conga.",
+       "evidence": "Following the security remediation by Conga, Salesforce has re-enabled Conga connected apps."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce directed customers facing ongoing issues with Conga to reach out to Conga directly because Salesforce Support cannot resolve platform issues outside Salesforce.",
+       "evidence": "It also said that customers experiencing issues with Conga should contact Conga, because the issue does not lie with the Salesforce platform and “Salesforce Support cannot resolve it.”"
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Wednesday, 09 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Google Analytics Introduces Ask Advisor Experience in Beta",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Ask Advisor in Google Analytics provides an agentic conversational experience built with Gemini capabilities.\n- Google Analytics offers Ask Advisor in beta for English-language properties to diagnose changes.\n- Users can ask questions about creating audiences or counting data streams.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Advise marketing clients to test Ask Advisor in beta for conversational analytics and audience creation workflows.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Google AI Blog",
+           "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SECURITY] Salesforce Restores Conga Connected Apps After Security Remediation",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce re-enabled connections to Conga connected apps on December 3 following security remediation by Conga.\n- Salesforce disabled the Conga connected app on November 26 after detecting suspicious activity in the credential store.\n- Salesforce directed customers with ongoing issues to contact Conga directly.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Instruct clients experiencing remaining Conga integration issues to submit support tickets directly to Conga.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Ben",
+           "url": "https://www.salesforceben.com/salesforce-restores-conga-integrations-a-week-after-suspicious-activity-shutdown/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 How would you advise a client who experienced issues during the recent Conga integration shutdown?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
