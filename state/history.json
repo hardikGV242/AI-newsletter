@@ -915,6 +915,88 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": 3,
+   "kind": "story",
+   "reason": "",
+   "headline": "Google and Salesforce Announce Geminiforce and Gemini 4 Coding Pilot",
+   "stories": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+     "title": "Try your Google AI Ultra plan in eligible coding agents",
+     "source": "Google AI Blog",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Google has launched a new pilot allowing Google AI Ultra subscribers to access Gemini 4 models directly inside eligible third-party coding tools and agents.",
+       "evidence": "Today, we’re launching a new pilot that lets Google AI Ultra subscribers use their personal plan to access Gemini 4 models directly inside eligible third-party coding tools and agents"
+      },
+      {
+       "id": "f2",
+       "fact": "Google AI Ultra subscribers receive a separate monthly allowance to try Gemini 4 models in eligible applications.",
+       "evidence": "Ultra subscribers receive a separate monthly allowance to try our latest Gemini 4 models in eligible apps"
+      },
+      {
+       "id": "f3",
+       "fact": "Connecting a Google AI Ultra plan unlocks four Gemini models designed for different stages of an agentic workflow.",
+       "evidence": "Connecting your Google AI Ultra plan unlocks four Gemini models tailored to different stages of an agentic workflow:"
+      },
+      {
+       "id": "f4",
+       "fact": "Google Antigravity remains the main home for the Google AI Ultra plan when performing heavy everyday coding.",
+       "evidence": "For heavy, everyday coding, Google Antigravity remains the primary home for your Google AI Ultra plan, with our highest weekly usage limits and deepest Gemini 4 integration."
+      },
+      {
+       "id": "f5",
+       "fact": "The pilot feature is available globally in countries and territories where both Google AI Ultra and the Gemini API are supported.",
+       "evidence": "Available globally in countries and territories where both Google AI Ultra and the Gemini API are supported; see the full list of available regions."
+      },
+      {
+       "id": "f6",
+       "fact": "Shared Google Family group members, Google AI Pro and Plus plans, and Google Workspace, Education, or Business accounts are not eligible during the pilot.",
+       "evidence": "During the pilot, shared Google Family group members, Google AI Pro and Plus plans, and Google Workspace, Education, or Google AI Ultra for Business accounts are not eligible."
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+     "title": "Google Cloud and Salesforce Launch Geminiforce so Sellers Can Prep, Pitch, and Follow Up Without Switching Apps",
+     "source": "Salesforce News",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "On December 9, 2026, Google Cloud and Salesforce announced Geminiforce, an expanded strategic partnership connecting Salesforce, Slack, and Tableau with the Gemini agent.",
+       "evidence": "SAN FRANCISCO — Dec. 9, 2026 — Today, Google Cloud and Salesforce announced Geminiforce, an expanded strategic partnership that connects Salesforce, Slack, and Tableau with the Gemini agent"
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce in Gemini is currently in beta, allowing sellers to access Salesforce data, workflows, and custom skills.",
+       "evidence": "Salesforce in Gemini: Beta available now. Access Salesforce data, workflows and custom skills for sellers in Gemini."
+      },
+      {
+       "id": "f3",
+       "fact": "Slack business context is accessible in Gemini today, while Gemini in Slack is planned as coming soon.",
+       "evidence": "Slack in Gemini and Gemini in Slack: Access Slack business context in Gemini today. Gemini in Slack coming soon."
+      },
+      {
+       "id": "f4",
+       "fact": "The integration connects Gemini to live Tableau data while applying Tableau's governance, row-level security, and semantic layer to every query.",
+       "evidence": "The integration connects Gemini to live Tableau data, applying Tableau’s governance, row-level security, and semantic layer to every query."
+      },
+      {
+       "id": "f5",
+       "fact": "KPMG is serving as a strategic design partner for Geminiforce to help shape enterprise AI implementation.",
+       "evidence": "KPMG is serving as a strategic design partner for Geminiforce, helping shape how the next generation of enterprise AI works in practice."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }
