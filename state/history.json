@@ -997,6 +997,15 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": 4,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "Why AI can sound sure and still be wrong",
+   "stories": [],
+   "backup_id": "jargon-hallucination"
   }
  ]
 }

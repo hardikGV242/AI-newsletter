@@ -1,0 +1,656 @@
+{
+ "date": "2026-12-11",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "https://www.salesforceben.com/salesforces-latest-security-requirement-changes-how-admins-can-prepare/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Google updates SynthID and Salesforce details login security roadmap",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google Updates SynthID Detector and Releases Verify AI API",
+        "text": "SynthID Detector checks uploaded images, video, and audio for C2PA Content Credentials. Google Cloud made the Verify AI API generally available for images today. The Verify AI API combines C2PA Content Credentials and broader AI image detection into a single API.",
+        "why_it_matters": "Consultants advising on digital content integrity should test the Verify AI API for client media workflows."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Salesforce Outlines SSO and SOAP API Login Retirement Timeline",
+        "text": "Salesforce plans to make the direct login block feature available on December 1, 2026 in Sandboxes and December 9, 2026 in Production. Salesforce plans to retire Platform SOAP API login() in Summer ’27 for API versions 31.0 to 64.0. Salesforce recommends migrating applications using SOAP login() to an External Client App with OAuth 2.0 before Summer ’27.",
+        "why_it_matters": "Architects should audit client integrations to replace legacy SOAP login() calls with External Client Apps before Summer ’27."
+       }
+      ],
+      "question": "Have you submitted your Friday quiz before scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "Which API versions of Platform SOAP API login() are planned for retirement in Summer ’27?",
+        "options": [
+         "API versions 1.0 to 30.0",
+         "API versions 31.0 to 64.0",
+         "API versions 65.0 to 100.0"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When is the free 5-Day AI Evaluation Intensive course planned to run?",
+        "options": [
+         "January 25 to 29, 2027",
+         "December 1 to 9, 2026",
+         "January 7 to 18, 2027"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "Since when have users been unable to create new Connected Apps in Salesforce?",
+        "options": [
+         "Summer ‘27",
+         "Spring ‘26",
+         "Winter ‘25"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "problems": [
+      "quiz 1: the number 1.0 is not in the source facts",
+      "quiz 1: the number 30.0 is not in the source facts",
+      "quiz 1: the number 65.0 is not in the source facts",
+      "quiz 1: the number 100.0 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Google updates SynthID and Salesforce details security changes",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google Updates SynthID Detector and Releases Verify AI API",
+        "text": "SynthID Detector now checks uploaded images, video, and audio for C2PA Content Credentials. Google Cloud made the Verify AI API generally available for images today. The Verify AI API combines C2PA Content Credentials and broader AI image detection into a single API.",
+        "why_it_matters": "Consultants should evaluate the Verify AI API when designing digital content verification workflows for client orgs."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Salesforce Details Login Security Requirements and SOAP API Retirement",
+        "text": "Salesforce plans to make the direct login block feature available on December 1, 2026 in Sandboxes. Salesforce plans to retire Platform SOAP API login() in Summer ’27 for API versions 31.0 to 64.0. Salesforce recommends migrating applications using SOAP login() to an External Client App with OAuth 2.0 before Summer ’27.",
+        "why_it_matters": "Architects must audit client integrations to replace legacy SOAP login() calls with External Client Apps before Summer ’27."
+       }
+      ],
+      "question": "Have you submitted your answers for today's Friday quiz before scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "Which API combines C2PA Content Credentials and broader AI image detection into a single API?",
+        "options": [
+         "Verify AI API",
+         "SynthID Detector",
+         "Ask Advisor"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When did Salesforce stop allowing users to create new Connected Apps?",
+        "options": [
+         "Spring ‘26",
+         "Summer ‘27",
+         "December 9, 2026"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When is the free 5-Day AI Evaluation Intensive course planned to run?",
+        "options": [
+         "January 25 to 29, 2027",
+         "January 7-18, 2027",
+         "February 4-20, 2027"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 1 (\"Which API combines C2PA Content Credentials and broader AI image detection into a single API?\") uses facts from the current fact sheet rather than the provided EARLIER FACTS."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "SynthID Detector now checks uploaded images, video, and audio for C2PA Content Credentials.",
+       "evidence": "SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners"
+      },
+      {
+       "id": "f2",
+       "fact": "HeyGen is a new partner providing imperceptible SynthID watermarks alongside Google, OpenAI, NVIDIA, Kakao, and Apple.",
+       "evidence": "imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen"
+      },
+      {
+       "id": "f3",
+       "fact": "Google Cloud is making the Verify AI API generally available for images today.",
+       "evidence": "Today, Google Cloud is also making the Verify AI API generally available for images"
+      },
+      {
+       "id": "f4",
+       "fact": "The Verify AI API combines C2PA Content Credentials and broader AI image detection into a single API.",
+       "evidence": "bringing together C2PA Content Credentials and broader AI image detection in a single API."
+      },
+      {
+       "id": "f5",
+       "fact": "AI Playground is expanding to more countries and languages globally.",
+       "evidence": "AI Playground is expanding to more countries and languages around the world."
+      },
+      {
+       "id": "f6",
+       "fact": "Search Search Live adds new visual responses for voice conversations.",
+       "evidence": "Search Search Live adds new visual responses for your voice conversations."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/salesforces-latest-security-requirement-changes-how-admins-can-prepare/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce plans to make the direct login block feature available on December 1, 2026 in Sandboxes and December 9, 2026 in Production.",
+       "evidence": "This feature is available on December 1, 2026 in Sandboxes and December 9, 2026 in Production."
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce plans to enforce the new direct login block behavior between January 7-18, 2027 in Sandboxes and February 4-20, 2027 in Production.",
+       "evidence": "The new behavior is enforced between January 7-18, 2027 in Sandboxes and February 4-20, 2027 in Production."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce plans to automatically migrate eligible orgs and users to the new Single Sign-On Required permission without requiring any action.",
+       "evidence": "Salesforce will automatically migrate eligible orgs and users, with no action required and no expected disruption."
+      },
+      {
+       "id": "f4",
+       "fact": "The new Single Sign-On permissions are scheduled to appear in Sandboxes on November 9 and in Production on November 13.",
+       "evidence": "The new permissions will appear in Sandboxes on November 9 and November 13 in Production."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce plans to migrate legacy SSO configurations in sandboxes between January 7-18, 2027 and in Production orgs between February 4-20, 2027.",
+       "evidence": "Salesforce will migrate sandboxes between January 7-18, 2027 and February 4-20, 2027 for Production orgs."
+      },
+      {
+       "id": "f6",
+       "fact": "Salesforce plans to retire Platform SOAP API login() in Summer ’27 for API versions 31.0 to 64.0.",
+       "evidence": "Salesforce is taking additional steps before SOAP API login() is retired in Summer ’27 for API versions 31.0 to 64.0."
+      },
+      {
+       "id": "f7",
+       "fact": "Salesforce recommends migrating applications using SOAP login() to an External Client App with OAuth 2.0 before Summer ’27.",
+       "evidence": "Salesforce’s advice is to migrate anything using SOAP login() to an External Client App with OAuth 2.0 now, rather than waiting until Summer ’27."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://www.salesforceben.com/salesforce-suspends-intellistacks-connected-apps-after-new-security-incident/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce suspends Intellistack integrations and OpenAI develops human rights pathway",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "OpenAI develops access pathway for human rights defenders",
+        "text": "OpenAI is developing a pathway for human rights defenders to bring forward issues unique to their work. Access to Daybreak is limited to approved users and subject to safeguards and usage restrictions. OpenAI aims to ensure artificial general intelligence benefits all of humanity.",
+        "why_it_matters": "Monitor AI compliance guidelines to ensure client AI implementations follow evolving safety standards."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Salesforce suspends Intellistack connected apps after security incident",
+        "text": "Salesforce suspended access to Intellistack connected apps following a recent security incident. Integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable. Salesforce stated the issue is not due to a vulnerability in the Salesforce platform.",
+        "why_it_matters": "Audit client orgs for affected Formstack integrations and prepare manual workarounds for business processes."
+       }
+      ],
+      "question": "Please submit your answers for today's Friday quiz before scores come out Saturday morning!",
+      "quiz": [
+       {
+        "q": "When is the Google and Kaggle 5-Day AI Evaluation Intensive course planned to run?",
+        "options": [
+         "January 25 to 29, 2027",
+         "December 9 to 13, 2026",
+         "November 26 to 30, 2026"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When will Connected Apps reach end of support according to Salesforce?",
+        "options": [
+         "Spring ‘26",
+         "Summer ‘27",
+         "Fall ‘28"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Which integrations are currently unavailable following the Intellistack security incident?",
+        "options": [
+         "Conga Composer and Conga Sign",
+         "Formstack Forms, Formstack Documents, and Intellistack Streamline",
+         "Dataloader and Salesforce CLI"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "problems": [
+      "quiz 1: the number 13 is not in the source facts",
+      "quiz 1: the number 30 is not in the source facts",
+      "quiz 2: the number 28 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Salesforce suspends Intellistack apps while OpenAI prepares human rights access",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "OpenAI develops access pathway for human rights defenders",
+        "text": "OpenAI is currently developing a pathway for human rights defenders to bring forward issues unique to their work. Access to Daybreak is limited to approved users and subject to safeguards and usage restrictions. OpenAI aims to ensure artificial general intelligence benefits all of humanity.",
+        "why_it_matters": "Track emerging AI access pathways to guide clients on safety compliance and usage policies."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Salesforce suspends Intellistack connected apps following security incident",
+        "text": "Salesforce suspended access to Intellistack connected apps following a recent security incident. Integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable. Salesforce stated that the issue is not due to a platform service disruption.",
+        "why_it_matters": "Audit client orgs for affected Formstack integrations and establish manual workarounds for critical business processes."
+       }
+      ],
+      "question": "Will you submit your Friday quiz responses before scores come out Saturday morning?",
+      "quiz": [
+       {
+        "q": "When is the Google and Kaggle 5-Day AI Evaluation Intensive course planned to run?",
+        "options": [
+         "January 25 to 29, 2027",
+         "December 9, 2026",
+         "November 26"
+        ],
+        "answer": 0
+       },
+       {
+        "q": "When will Connected Apps reach end of support according to Salesforce?",
+        "options": [
+         "Spring ‘26",
+         "Summer ‘27",
+         "December 3"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "Which integrations are currently unavailable following the Intellistack security incident?",
+        "options": [
+         "Dataloader and Salesforce CLI",
+         "Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline",
+         "GoFundMe Pro and Talent Rover"
+        ],
+        "answer": 1
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 3 ('Which integrations are currently unavailable following the Intellistack security incident?') relies on facts from today's story instead of EARLIER FACTS."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/index/honoring-human-rights-defenders",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "OpenAI's mission is to ensure that artificial general intelligence benefits all of humanity.",
+       "evidence": "OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity."
+      },
+      {
+       "id": "f3",
+       "fact": "Human rights defenders often work with small teams and limited resources across locations they cannot safely or easily reach.",
+       "evidence": "Human rights defenders often work with small teams and limited resources, across places they cannot safely or easily reach."
+      },
+      {
+       "id": "f4",
+       "fact": "Access to Daybreak is limited to approved users and subject to safeguards and usage restrictions.",
+       "evidence": "Because those capabilities can also be misused, access is limited to approved users and subject to safeguards and restrictions on use."
+      },
+      {
+       "id": "f5",
+       "fact": "OpenAI is currently developing a pathway for human rights defenders to bring forward issues unique to their work.",
+       "evidence": "We’re currently developing a pathway for human rights defenders to bring forward issues that are unique to their work so we can better address them."
+      }
+     ],
+     "dropped": [
+      "f1: number 10 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://www.salesforceben.com/salesforce-suspends-intellistacks-connected-apps-after-new-security-incident/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce suspended access to Intellistack's connected apps following a recent security incident.",
+       "evidence": "Salesforce has suspended access to Intellistack’s connected apps following “a recent security incident”, according to a new advisory."
+      },
+      {
+       "id": "f2",
+       "fact": "The suspension makes Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline currently unavailable.",
+       "evidence": "This means that Salesforce integrations for Formstack Forms, Formstack for Salesforce, Formstack Documents, and Intellistack Streamline are currently unavailable."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce stated that the issue is not due to a platform service disruption or vulnerability in the Salesforce platform.",
+       "evidence": "Salesforce’s advisory provides more detailed information, claiming that this is not the result of a Salesforce platform service disruption or any vulnerability on the platform."
+      },
+      {
+       "id": "f4",
+       "fact": "The affected integrations will remain unavailable until Intellistack completes security remediation and shows they can be restored safely.",
+       "evidence": "The integrations will remain unavailable until Intellistack completes the necessary security remediation and demonstrates that the integrations can be safely restored."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce disabled integrations with GoFundMe Pro and Talent Rover in November after identifying suspicious use of access tokens.",
+       "evidence": "In November, Salesforce disabled integrations with GoFundMe Pro and Talent Rover after identifying “suspicious use of access tokens” associated with the third-party providers."
+      },
+      {
+       "id": "f6",
+       "fact": "Salesforce announced that Connected Apps will reach end of support in Summer ‘27 through an upcoming release update.",
+       "evidence": "The company announced Connected Apps will reach end of support in Summer ‘27 via the upcoming Migrate All Connected Apps to External Client Apps release update, following multiple exploitation efforts."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://www.salesforceben.com/every-salesforce-deadline-admins-cant-miss-before-summer-27/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Google launches new Gemini speech models and Salesforce updates key retirement dates.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google launches Gemini speech models for real-time and batch transcription",
+        "text": "Google launched 2 speech-to-text models named Gemini Transcribe Live 1 and Gemini Transcribe 1. Enterprise customers can access both generally available models in Gemini for business via the API and console. Gemini Transcribe 1 processes pre-recorded audio approximately 30% faster than Gemini 3.5 Transcribe.",
+        "why_it_matters": "Evaluate these models for clients building custom voice or call transcription integrations."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce announces retirement dates for Outlook integration and Quip subscriptions",
+        "text": "Salesforce moved the retirement date for Salesforce for Outlook forward to January 30, 2027. Salesforce plans to retire Quip, setting March 1, 2027, as the final date for subscription renewals. Microsoft will permanently disable Exchange Web Services in Exchange Online starting April 1, 2027.",
+        "why_it_matters": "Audit client orgs using Salesforce for Outlook or Quip to plan migration timelines before 2027."
+       }
+      ],
+      "question": "Have you completed today's Friday quiz? Submit your answers today before scores come out Saturday morning!",
+      "quiz": [
+       {
+        "q": "What is the updated retirement date for Salesforce for Outlook?",
+        "options": [
+         "December 2027",
+         "January 30, 2027",
+         "March 1, 2027",
+         "April 1, 2027"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "How many custom terms can users include in Gemini Transcribe Live 1 and Gemini Transcribe 1?",
+        "options": [
+         "Up to 100 custom terms",
+         "Up to 500 custom terms",
+         "Up to 1,000 custom terms",
+         "Up to 5,000 custom terms"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Since which release have users been unable to create new Salesforce Connected Apps?",
+        "options": [
+         "Spring ‘26",
+         "Summer ‘26",
+         "Spring ‘27",
+         "Summer ‘27"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "quiz 2: the number 100 is not in the source facts",
+      "quiz 2: the number 500 is not in the source facts",
+      "quiz 2: the number 5000 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Google launches speech models and Salesforce updates key retirement dates.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google launches Gemini speech models for streaming and batch audio",
+        "text": "Google launched 2 new speech-to-text models named Gemini Transcribe Live 1 and Gemini Transcribe 1. Both models allow users to include up to 1,000 custom terms to improve transcription recognition. Gemini Transcribe Live 1 supports 88 languages, while Gemini Transcribe 1 supports 93 languages.",
+        "why_it_matters": "Evaluate these models for clients building custom voice or call transcription integrations."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce updates key retirement dates for Outlook integration and Quip",
+        "text": "Salesforce moved the retirement date for Salesforce for Outlook forward from December 2027 to January 30, 2027. Salesforce plans to retire Quip, making March 1, 2027, the last date for subscription renewals. Microsoft will permanently disable Exchange Web Services in Exchange Online starting April 1, 2027.",
+        "why_it_matters": "Audit client orgs using Salesforce for Outlook or Quip to plan migrations before 2027."
+       }
+      ],
+      "question": "Submit your answers for today's Friday quiz before scores come out Saturday morning!",
+      "quiz": [
+       {
+        "q": "What is the updated retirement date for Salesforce for Outlook?",
+        "options": [
+         "December 2027",
+         "January 30, 2027",
+         "March 1, 2027",
+         "April 1, 2027"
+        ],
+        "answer": 1
+       },
+       {
+        "q": "When will Salesforce Connected Apps reach end of support?",
+        "options": [
+         "Spring ‘26",
+         "Spring ‘27",
+         "Summer ‘27"
+        ],
+        "answer": 2
+       },
+       {
+        "q": "Which product is replacing Connected Apps for external systems connecting to Salesforce?",
+        "options": [
+         "External Client Apps",
+         "Ask Advisor",
+         "Geminiforce",
+         "Google Antigravity"
+        ],
+        "answer": 0
+       }
+      ]
+     },
+     "problems": [
+      "Quiz question 1 ('What is the updated retirement date for Salesforce for Outlook?') uses facts from the current fact sheets rather than EARLIER FACTS."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Google launched two new speech-to-text models, Gemini Transcribe Live 1 and Gemini Transcribe 1, for real-time streaming and long-form batch audio transcription.",
+       "evidence": "We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio."
+      },
+      {
+       "id": "f2",
+       "fact": "Developers and businesses can begin building with both models today using Google AI Studio and the Gemini API.",
+       "evidence": "Developers and businesses can start building with both models today through Google AI Studio and the Gemini API."
+      },
+      {
+       "id": "f3",
+       "fact": "Both new models allow users to include up to 1,000 custom terms to improve transcription recognition.",
+       "evidence": "Both models deliver higher accuracy and let you add up to 1,000 custom terms to improve recognition, tailored for two core transcription workflows:"
+      },
+      {
+       "id": "f4",
+       "fact": "Gemini Transcribe Live 1 supports 88 languages, while Gemini Transcribe 1 supports 93 languages.",
+       "evidence": "Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages."
+      },
+      {
+       "id": "f5",
+       "fact": "Gemini Transcribe 1 processes pre-recorded audio approximately 30% faster than Gemini 3.5 Transcribe.",
+       "evidence": "Gemini Transcribe 1 can handle continuous audio up to 8 hours long without losing track of the recording, processing pre-recorded audio ~30% faster than Gemini 3.5 Transcribe."
+      },
+      {
+       "id": "f6",
+       "fact": "Gemini Transcribe 1 provides word-level timestamps and can separate up to 8 speakers on recordings under 15 minutes long.",
+       "evidence": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes."
+      },
+      {
+       "id": "f7",
+       "fact": "For enterprise customers, the new models are generally available in Gemini for business via the API and console.",
+       "evidence": "For Enterprises: Generally available in Gemini for business via API and the console."
+      },
+      {
+       "id": "f8",
+       "fact": "For consumers, the features are available today in the Gemini app and on YouTube, and are rolling out on Chrome and Google Antigravity.",
+       "evidence": "For Consumers: Available today in the Gemini app and on YouTube for automatic captions on all videos, including Shorts, and rolling out on Chrome and Google Antigravity."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/every-salesforce-deadline-admins-cant-miss-before-summer-27/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce moved the retirement date for Salesforce for Outlook forward from December 2027 to January 30, 2027.",
+       "evidence": "Salesforce for Outlook was originally scheduled to retire in December 2027, but the retirement has been pulled forward to January 30, 2027!"
+      },
+      {
+       "id": "f4",
+       "fact": "The Spring ’27 preview window is scheduled to run from January 10 to February 20, 2027.",
+       "evidence": "The Spring ’27 preview window runs from January 10 to February 20, 2027."
+      },
+      {
+       "id": "f7",
+       "fact": "Salesforce plans to retire Quip, making March 1, 2027, the last date for subscription renewals.",
+       "evidence": "Salesforce is retiring Quip, and March 1, 2027, is the final date for subscription renewals."
+      },
+      {
+       "id": "f8",
+       "fact": "Microsoft has announced that Exchange Web Services will be permanently disabled in Exchange Online starting April 1, 2027.",
+       "evidence": "Microsoft has announced that Exchange Web Services (EWS) will be permanently disabled in Exchange Online from April 1, 2027."
+      }
+     ],
+     "dropped": [
+      "f2: number 2026 not in its evidence",
+      "f3: number 30 not in its evidence",
+      "f5: number 2027 not in its evidence",
+      "f6: number 2027 not in its evidence"
+     ]
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "backup",
+ "reason": "no story passed all the checks",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Friday, 11 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[JARGON BUSTER] Why AI can sound sure and still be wrong",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "When an AI says something untrue in a confident way, people call it a hallucination. The fix is a habit, not a tool: for anything important, open the original source and check it yourself. That is why every story in this newsletter links to its source.",
+         "wrap": true,
+         "spacing": "Small"
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Have you ever caught an AI being confidently wrong? What happened?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
