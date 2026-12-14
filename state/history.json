@@ -1006,6 +1006,15 @@
    "headline": "Why AI can sound sure and still be wrong",
    "stories": [],
    "backup_id": "jargon-hallucination"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": 0,
+   "kind": "backup",
+   "reason": "RuntimeError: no fresh stories from any feed",
+   "headline": "Salesforce Flow in one minute",
+   "stories": [],
+   "backup_id": "jargon-flow"
   }
  ]
 }
