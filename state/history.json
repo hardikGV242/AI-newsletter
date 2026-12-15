@@ -1015,6 +1015,88 @@
    "headline": "Salesforce Flow in one minute",
    "stories": [],
    "backup_id": "jargon-flow"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": 1,
+   "kind": "story",
+   "reason": "",
+   "headline": "Updates on OpenAI Skydive and Salesforce Agentforce Video Guidance",
+   "stories": [
+    {
+     "url": "https://openai.com/index/meet-skydive",
+     "title": "Meet Skydive",
+     "source": "OpenAI News",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Skydive is a new interface for your computer accessible through the ChatGPT desktop app for macOS that turns words into actions.",
+       "evidence": "Skydive is a new interface for your computer that turns words into actions."
+      },
+      {
+       "id": "f2",
+       "fact": "OpenAI plans to bring Skydive to Windows and to Pro users in the European Economic Area, United Kingdom, and Switzerland soon.",
+       "evidence": "We’re working to bring it to Pro users in these areas, and to Windows, soon."
+      },
+      {
+       "id": "f3",
+       "fact": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed.",
+       "evidence": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed."
+      },
+      {
+       "id": "f4",
+       "fact": "ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost.",
+       "evidence": "ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost."
+      },
+      {
+       "id": "f6",
+       "fact": "To protect user privacy, OpenAI does not save images, screen video, or microphone audio during the use of the Skydive app for any reason.",
+       "evidence": "To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason."
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+     "title": "Salesforce and SharkNinja Pilot Real-Time AI Video and Voice Guidance on Agentforce",
+     "source": "Salesforce News",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "SharkNinja and the Salesforce AI Research Team collaborated on Glimpse as the next version of SharkNinja's Unboxing Agent.",
+       "evidence": "SharkNinja and the Salesforce AI Research Team collaborated on Glimpse, the next version of SharkNinja’s Unboxing Agent"
+      },
+      {
+       "id": "f2",
+       "fact": "Glimpse is powered by Gemini and the Agentforce Video Harness from Salesforce AI Research to allow participating AutoBarista customers to use smartphone camera guidance.",
+       "evidence": "Powered by Gemini and the Agentforce Video Harness from Salesforce AI Research, Glimpse lets participating AutoBarista customers point their smartphone camera at their machine"
+      },
+      {
+       "id": "f3",
+       "fact": "The Glimpse pilot launches this week for select AutoBarista customers in the U.S.",
+       "evidence": "The Glimpse pilot launches this week with select AutoBarista customers in the U.S."
+      },
+      {
+       "id": "f4",
+       "fact": "The pilot originated from Salesforce’s AI Foundry incubation program.",
+       "evidence": "The pilot came out of Salesforce’s AI Foundry incubation program, and SharkNinja is moving with scale in mind."
+      },
+      {
+       "id": "f5",
+       "fact": "Customers launch the live video guidance by scanning a QR code on the AutoBarista box.",
+       "evidence": "A customer scans the QR code on the AutoBarista box to open SharkNinja’s mobile support assistant and launch live video guidance."
+      },
+      {
+       "id": "f6",
+       "fact": "Safety controls for the system include explicit customer consent, AI disclosures, authenticated access, quality monitoring, and a toggle to turn off video reasoning.",
+       "evidence": "Safeguards include explicit customer consent and AI disclosures, authenticated access, active quality monitoring, and a toggle that turns off video reasoning while keeping the standard support assistant."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }

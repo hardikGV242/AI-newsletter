@@ -1,0 +1,233 @@
+{
+ "date": "2026-12-15",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/index/meet-skydive",
+    "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Updates on OpenAI Skydive and Salesforce Agentforce Video Guidance",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "OpenAI Launches Skydive Interface on ChatGPT Desktop App for macOS",
+        "text": "OpenAI released Skydive, a computer interface inside the ChatGPT desktop app for macOS that turns words into actions. At launch, all ChatGPT users with Skydive access can run the feature at Default model speed. To protect user privacy, OpenAI does not save images, screen video, or microphone audio.",
+        "why_it_matters": "Consultants using macOS can explore desktop automation while keeping client screen and audio data private."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce and SharkNinja Pilot Glimpse Agentforce Video Guidance",
+        "text": "Salesforce AI Research and SharkNinja launched a limited pilot for Glimpse, an update to the Unboxing Agent. Powered by Gemini and the Agentforce Video Harness, Glimpse provides live video guidance to select U.S. AutoBarista customers scanning a QR code. Safety controls include explicit customer consent, authenticated access, quality monitoring, and a video reasoning toggle.",
+        "why_it_matters": "Architects should monitor this limited pilot to prepare clients for future real-time video guidance capabilities in Agentforce."
+       }
+      ],
+      "question": "Has anyone already used real-time video guidance or desktop AI tools in a client org?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/index/meet-skydive",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Skydive is a new interface for your computer accessible through the ChatGPT desktop app for macOS that turns words into actions.",
+       "evidence": "Skydive is a new interface for your computer that turns words into actions."
+      },
+      {
+       "id": "f2",
+       "fact": "OpenAI plans to bring Skydive to Windows and to Pro users in the European Economic Area, United Kingdom, and Switzerland soon.",
+       "evidence": "We’re working to bring it to Pro users in these areas, and to Windows, soon."
+      },
+      {
+       "id": "f3",
+       "fact": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed.",
+       "evidence": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed."
+      },
+      {
+       "id": "f4",
+       "fact": "ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost.",
+       "evidence": "ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost."
+      },
+      {
+       "id": "f6",
+       "fact": "To protect user privacy, OpenAI does not save images, screen video, or microphone audio during the use of the Skydive app for any reason.",
+       "evidence": "To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason."
+      }
+     ],
+     "dropped": [
+      "f5: number 2.1 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "SharkNinja and the Salesforce AI Research Team collaborated on Glimpse as the next version of SharkNinja's Unboxing Agent.",
+       "evidence": "SharkNinja and the Salesforce AI Research Team collaborated on Glimpse, the next version of SharkNinja’s Unboxing Agent"
+      },
+      {
+       "id": "f2",
+       "fact": "Glimpse is powered by Gemini and the Agentforce Video Harness from Salesforce AI Research to allow participating AutoBarista customers to use smartphone camera guidance.",
+       "evidence": "Powered by Gemini and the Agentforce Video Harness from Salesforce AI Research, Glimpse lets participating AutoBarista customers point their smartphone camera at their machine"
+      },
+      {
+       "id": "f3",
+       "fact": "The Glimpse pilot launches this week for select AutoBarista customers in the U.S.",
+       "evidence": "The Glimpse pilot launches this week with select AutoBarista customers in the U.S."
+      },
+      {
+       "id": "f4",
+       "fact": "The pilot originated from Salesforce’s AI Foundry incubation program.",
+       "evidence": "The pilot came out of Salesforce’s AI Foundry incubation program, and SharkNinja is moving with scale in mind."
+      },
+      {
+       "id": "f5",
+       "fact": "Customers launch the live video guidance by scanning a QR code on the AutoBarista box.",
+       "evidence": "A customer scans the QR code on the AutoBarista box to open SharkNinja’s mobile support assistant and launch live video guidance."
+      },
+      {
+       "id": "f6",
+       "fact": "Safety controls for the system include explicit customer consent, AI disclosures, authenticated access, quality monitoring, and a toggle to turn off video reasoning.",
+       "evidence": "Safeguards include explicit customer consent and AI disclosures, authenticated access, active quality monitoring, and a toggle that turns off video reasoning while keeping the standard support assistant."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Salesforce Ben: HTTP 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Tuesday, 15 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] OpenAI Launches Skydive Interface on ChatGPT Desktop App for macOS",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- OpenAI released Skydive, a computer interface inside the ChatGPT desktop app for macOS that turns words into actions.\n- At launch, all ChatGPT users with Skydive access can run the feature at Default model speed.\n- To protect user privacy, OpenAI does not save images, screen video, or microphone audio.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Consultants using macOS can explore desktop automation while keeping client screen and audio data private.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/index/meet-skydive"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AGENTFORCE] Salesforce and SharkNinja Pilot Glimpse Agentforce Video Guidance",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce AI Research and SharkNinja launched a limited pilot for Glimpse, an update to the Unboxing Agent.\n- Powered by Gemini and the Agentforce Video Harness, Glimpse provides live video guidance to select U.S.\n- AutoBarista customers scanning a QR code.\n- Safety controls include explicit customer consent, authenticated access, quality monitoring, and a video reasoning toggle.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Architects should monitor this limited pilot to prepare clients for future real-time video guidance capabilities in Agentforce.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Has anyone already used real-time video guidance or desktop AI tools in a client org?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
