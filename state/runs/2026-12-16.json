@@ -1,0 +1,231 @@
+{
+ "date": "2026-12-16",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce in Claude expands as AI code review tools emerge",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Meesho builds mReview to clear low-risk pull requests using AI",
+        "text": "Meesho built an AI code review system using GPT-6.1 Sol and the Codex SDK to flag high-risk changes for human review. Separate agents in mReview inspect code for errors, security issues, and performance risks. The system automatically approves pull requests only when rated low risk with all comments resolved.",
+        "why_it_matters": "Evaluate automated code review patterns when designing DevOps pipelines for client development teams."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce in Claude expands to marketing, revenue, and commerce teams",
+        "text": "Salesforce in Claude is generally available for Claude Team and Enterprise plans, bringing 37 sales skills plus new skills for marketing, commerce, and revenue teams. Agent Tracing is in Beta so customers can see individual tool calls. Role-specific artifact templates on AgentExchange visualize live Salesforce data.",
+        "why_it_matters": "Advise enterprise clients on leveraging prebuilt skills and artifact templates to connect Claude to live Salesforce data."
+       }
+      ],
+      "question": "How would you advise a client looking to connect Claude to live Salesforce data across marketing and revenue teams?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Meesho built a code review system using GPT-6.1 Sol and the Codex SDK to check for proven bugs and flag higher-risk changes for human review.",
+       "evidence": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+      },
+      {
+       "id": "f2",
+       "fact": "Within mReview, one agent looks for code errors, another checks for security issues, and a third identifies changes that could slow down an application.",
+       "evidence": "One agent looks for errors in how the code works, another for security issues, and another for changes that could slow down an application."
+      },
+      {
+       "id": "f3",
+       "fact": "mReview leaves a finding out of pull request comments if it cannot point to code supporting that finding.",
+       "evidence": "If it can’t point to code that supports the finding, mReview leaves it out of the comments on the pull request."
+      },
+      {
+       "id": "f4",
+       "fact": "An agent in mReview combines duplicate findings so that only blockers and warnings reach the pull request.",
+       "evidence": "Another agent combines duplicate findings and selects the most important issues to post; only blockers and warnings reach the pull request."
+      },
+      {
+       "id": "f5",
+       "fact": "mReview automatically approves a pull request only when it is rated low risk and all of its comments are resolved.",
+       "evidence": "mReview approves a pull request automatically only when it's rated low risk and every comment on it has been resolved."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "In August, Salesforce announced Salesforce in Claude to bring live Salesforce data and 37 prebuilt sales skills into Claude.",
+       "evidence": "In August, we announced Salesforce in Claude — a new “headless” approach to work that brings live Salesforce data and 37 prebuilt sales skills directly into Claude"
+      },
+      {
+       "id": "f2",
+       "fact": "More than half of the employees at BACA Systems are already using Salesforce in Claude.",
+       "evidence": "At BACA Systems, more than half of employees are already using Salesforce in Claude"
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce in Claude is generally available and expanding beyond sales with prebuilt skills for marketing, commerce, and revenue teams.",
+       "evidence": "Today, Salesforce in Claude is generally available and expanding beyond sales with new prebuilt skills for marketing, commerce, and revenue teams."
+      },
+      {
+       "id": "f4",
+       "fact": "Agent Tracing, which is currently in Beta, allows customers to see the individual tool calls an agent makes.",
+       "evidence": "With Agent Tracing (Beta), customers can also see the individual tool calls an agent makes."
+      },
+      {
+       "id": "f5",
+       "fact": "Role-specific artifact templates are available on AgentExchange to help users quickly visualize and act on live Salesforce data.",
+       "evidence": "Available on AgentExchange, these role-specific templates help everyone from CMOs to individual sellers quickly visualize and act on their live Salesforce data without having to build from scratch."
+      },
+      {
+       "id": "f6",
+       "fact": "Salesforce in Claude, including sales, revenue, marketing, and commerce skills, is generally available now for Claude Team and Enterprise plans.",
+       "evidence": "Salesforce in Claude, inclusive of sales, revenue, marketing, and commerce skills, is generally available now for Claude Team and Enterprise plans."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Wednesday, 16 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Meesho builds mReview to clear low-risk pull requests using AI",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Meesho built an AI code review system using GPT-6.1 Sol and the Codex SDK to flag high-risk changes for human review.\n- Separate agents in mReview inspect code for errors, security issues, and performance risks.\n- The system automatically approves pull requests only when rated low risk with all comments resolved.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Evaluate automated code review patterns when designing DevOps pipelines for client development teams.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce in Claude expands to marketing, revenue, and commerce teams",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce in Claude is generally available for Claude Team and Enterprise plans, bringing 37 sales skills plus new skills for marketing, commerce, and revenue teams.\n- Agent Tracing is in Beta so customers can see individual tool calls.\n- Role-specific artifact templates on AgentExchange visualize live Salesforce data.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Advise enterprise clients on leveraging prebuilt skills and artifact templates to connect Claude to live Salesforce data.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 How would you advise a client looking to connect Claude to live Salesforce data across marketing and revenue teams?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
