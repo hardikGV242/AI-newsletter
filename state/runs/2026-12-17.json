@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-17",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Updates on Deutsche Telekom AI Assistant and Marketing Cloud Next",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Deutsche Telekom Builds Magenta AI Assistant with OpenAI",
+        "text": "Deutsche Telekom used OpenAI models and Codex to build its Magenta AI Assistant. Codex reduced the time required to build and test translation prototypes from 1 day or more to hours. ChatGPT Enterprise usage expanded from 18,000 to 50,000 employees within weeks.",
+        "why_it_matters": "Evaluate code generation tools like Codex to accelerate custom prototype development for client projects."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce Expands Marketing Cloud Next with New AI Capabilities",
+        "text": "Campaign Agent is generally available now in Marketing Cloud Next. Palmata is available now to measure brand visibility in AI-generated answers. Data 360 Goal-Based Segmentation is expected to be available in beta in February 2027.",
+        "why_it_matters": "Review these new Marketing Cloud Next features with clients to optimize AI brand tracking and campaign delivery."
+       }
+      ],
+      "question": "Who will try these new features in a sandbox and share what they find?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Deutsche Telekom uses OpenAI models and Codex to build its Magenta AI Assistant.",
+       "evidence": "Deutsche Telekom uses OpenAI models and Codex to build Magenta AI Assistant, helping people be understood through live translation and more."
+      },
+      {
+       "id": "f2",
+       "fact": "Deutsche Telekom's network-integrated live real-time translation service went live in December 2026.",
+       "evidence": "it is designed for example, to translate speech in real time. The service went live in December 2026."
+      },
+      {
+       "id": "f3",
+       "fact": "Deutsche Telekom took approximately 12 months from the initial OpenAI demonstration to create a working network-integrated translation experience.",
+       "evidence": "Approximately 12 months from the first OpenAI demonstration to a working network-integrated translation experience."
+      },
+      {
+       "id": "f4",
+       "fact": "By using Codex, Deutsche Telekom reduced the time required to build and test translation prototypes from a day or more to hours.",
+       "evidence": "A day or more → hours to build and test some translation prototypes using Codex."
+      },
+      {
+       "id": "f5",
+       "fact": "ChatGPT Enterprise usage at Deutsche Telekom expanded from 18,000 to 50,000 employees within weeks.",
+       "evidence": "50,000 employees using ChatGPT Enterprise, up from 18,000 within weeks."
+      },
+      {
+       "id": "f6",
+       "fact": "Deutsche Telekom plans to develop its AI services into a personal assistant that handles tasks on behalf of customers.",
+       "evidence": "Knowing the context and being trusted, we can offer services for things customers won’t need to take care of themselves."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "During Cyber Week 2026, one in five shoppers started their shopping journey with AI, and AI referral traffic to brands surged 93%.",
+       "evidence": "During Cyber Week 2026, one in five shoppers started their shopping journey with AI, and AI referral traffic to brands surged 93%."
+      },
+      {
+       "id": "f2",
+       "fact": "Palmata is available now to help marketers measure and improve how their brands appear in AI-generated answers and recommendations.",
+       "evidence": "Palmata: Available now. Helps marketers measure and improve how their brands appear in AI-generated answers and recommendations."
+      },
+      {
+       "id": "f3",
+       "fact": "Piper for Marketing from Qualified is generally available now to engage prospective buyers, qualify inbound demand, and book sales meetings in real time.",
+       "evidence": "Piper for Marketing from Qualified: Generally available now. Engages prospective buyers, qualifies inbound demand, and books sales meetings in real time."
+      },
+      {
+       "id": "f4",
+       "fact": "Campaign Agent is generally available now in Marketing Cloud Next.",
+       "evidence": "Campaign Agent: Generally available now in Marketing Cloud Next."
+      },
+      {
+       "id": "f5",
+       "fact": "The Campaign Agent connector for Contentful is expected to be available in December 2026.",
+       "evidence": "Campaign Agent connector for Contentful: Expected to be available in December 2026."
+      },
+      {
+       "id": "f6",
+       "fact": "Data 360 Goal-Based Segmentation is expected to be available in beta in February 2027.",
+       "evidence": "Data 360 Goal-Based Segmentation: Expected to be available in beta in February 2027."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [
+  "Google DeepMind Blog: not well-formed (invalid token): line 1, column 0"
+ ],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Thursday, 17 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Deutsche Telekom Builds Magenta AI Assistant with OpenAI",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Deutsche Telekom used OpenAI models and Codex to build its Magenta AI Assistant.\n- Codex reduced the time required to build and test translation prototypes from 1 day or more to hours.\n- ChatGPT Enterprise usage expanded from 18,000 to 50,000 employees within weeks.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Evaluate code generation tools like Codex to accelerate custom prototype development for client projects.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce Expands Marketing Cloud Next with New AI Capabilities",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Campaign Agent is generally available now in Marketing Cloud Next.\n- Palmata is available now to measure brand visibility in AI-generated answers.\n- Data 360 Goal-Based Segmentation is expected to be available in beta in February 2027.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review these new Marketing Cloud Next features with clients to optimize AI brand tracking and campaign delivery.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce News",
+           "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Who will try these new features in a sandbox and share what they find?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
