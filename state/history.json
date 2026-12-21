@@ -1266,6 +1266,15 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": 0,
+   "kind": "backup",
+   "reason": "RuntimeError: no fresh stories from any feed",
+   "headline": "Sandbox: the safe place to practise",
+   "stories": [],
+   "backup_id": "jargon-sandbox"
   }
  ]
 }
