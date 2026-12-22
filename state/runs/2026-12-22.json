@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-22",
+ "attempts": [
+  {
+   "stories": [
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Daily digest on Hebbia test results and new Flow features",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Hebbia test results using GPT-6.3 Astra",
+        "text": "Bankers, investors, consultants, and lawyers use Hebbia to analyze financial statements and review contracts. Hebbia uses its own machine learning models to parse complex documents and pass relevant passages to GPT-6.3 Astra. GPT-6.3 Astra completed financial analyses in about 5 steps instead of 9.",
+        "why_it_matters": "Review how your clients handle complex document parsing to reduce the time spent piecing together numbers."
+       },
+       {
+        "story_id": 2,
+        "tag": "DEV / FLOW",
+        "title": "Ten new Salesforce Flow features in Spring 27",
+        "text": "Flow Builder users can set the Output Type of the Get Records element to Map and select a field as a key. Schedule-Triggered Flow interviews can run up to 500,000 times per day or 200 times user licenses. Screen Flows can configure screens from a side panel instead of a pop-up modal.",
+        "why_it_matters": "Test these new configuration options in your pre-release orgs to streamline upcoming delivery work."
+       }
+      ],
+      "question": "Has anyone on the team already used this in a client org?",
+      "quiz": []
+     },
+     "problems": [
+      "story 2 text: the number 500000 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Daily digest on Hebbia test results and new Flow features",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Hebbia test results using GPT-6.3 Astra",
+        "text": "Bankers, investors, consultants, and lawyers use Hebbia to analyze financial statements and review contracts. Hebbia uses its own machine learning models to parse complex documents and pass relevant passages to GPT-6.3 Astra. GPT-6.3 Astra completed financial analyses in about 5 steps instead of 9.",
+        "why_it_matters": "Review how your clients handle complex document parsing to reduce the time spent piecing together numbers."
+       },
+       {
+        "story_id": 2,
+        "tag": "DEV / FLOW",
+        "title": "Ten new Salesforce Flow features in Spring 27",
+        "text": "Flow Builder users can set the Output Type of the Get Records element to Map and select a field as a key. Schedule-Triggered Flow interviews can run up to half a million times per day or 200 times the number of user licenses in an org. Screen Flows can configure screens from a side panel instead of a pop-up modal.",
+        "why_it_matters": "Test these new configuration options in your pre-release orgs to streamline upcoming delivery work."
+       }
+      ],
+      "question": "Has anyone on the team already used this in a client org?",
+      "quiz": []
+     },
+     "problems": [
+      "story 2 text: write numbers as digits exactly as in the facts (found 'million')"
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Bankers, investors, consultants, and lawyers use Hebbia to analyze financial statements, review contracts, and trace answers back to sourced citations.",
+       "evidence": "Bankers, investors, consultants and lawyers use Hebbia to analyze financial statements, review contracts, and trace each answer back to sourced citations."
+      },
+      {
+       "id": "f2",
+       "fact": "In Hebbia's tests, earlier OpenAI models took nine steps to complete certain financial analyses, whereas GPT-6.3 Astra took about five.",
+       "evidence": "In Hebbia’s tests, earlier OpenAI models typically took nine steps to complete certain financial analyses. GPT‑6.3 Astra took about five."
+      },
+      {
+       "id": "f3",
+       "fact": "Hebbia uses its own machine learning models to parse complex documents and pass relevant passages and figures to GPT-6.3 Astra.",
+       "evidence": "Hebbia’s own machine learning models parse complex documents, identify relevant passages and figures, and pass them to GPT‑6.3 Astra."
+      },
+      {
+       "id": "f4",
+       "fact": "GPT-6.3 Astra recalculated a borrower's leverage ratios under amended terms to show how debt compared with earnings.",
+       "evidence": "GPT‑6.3 Astra then recalculated the borrower’s leverage ratios under the amended terms, showing how its debt compared with its earnings."
+      },
+      {
+       "id": "f5",
+       "fact": "Hebbia uses GPT-6.3 Astra to help deal teams spend less time piecing together numbers and more time weighing their meaning.",
+       "evidence": "With GPT‑6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://www.salesforceben.com/10-new-salesforce-flow-features-in-spring-27/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "In Salesforce Flow Builder, users can set the Output Type of the Get Records element to Map and select a field to use as a key.",
+       "evidence": "you can now set the Output Type of the Get Records element to Map, and select one of the fields you’d like to use as a key."
+      },
+      {
+       "id": "f2",
+       "fact": "Schedule-Triggered Flow interviews can run up to half a million times per day or 200 times the number of user licenses in an org, whichever is greater.",
+       "evidence": "Now, you can run up to half a million Schedule-Triggered Flow interviews per day, or 200 times the number of user licenses in your org, whichever is greater."
+      },
+      {
+       "id": "f3",
+       "fact": "Flows that run on a weekly basis can now be set up with a Custom Weekly Schedule.",
+       "evidence": "What we missed was the fact that you can now also set up a Custom Weekly Schedule for those that run on a weekly basis."
+      },
+      {
+       "id": "f4",
+       "fact": "In Spring '27, users can enable or disable individual flows from within another flow.",
+       "evidence": "Now, in Spring ‘27, you can also enable or disable individual flows from within another flow."
+      },
+      {
+       "id": "f6",
+       "fact": "Spring '27 allows screens in Screen Flows to be configured from a side panel instead of a traditional pop-up modal.",
+       "evidence": "Spring ‘27 introduces the ability to configure screens in Screen Flows from a side panel, as opposed to the traditional pop-up modal."
+      }
+     ],
+     "dropped": [
+      "f5: number 27 not in its evidence",
+      "f7: number 27 not in its evidence"
+     ]
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Daily AI and Salesforce Digest for Consulting Teams",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google AI Updates Feature Real-Time Translation and Spreadsheet Automation",
+        "text": "Google Meet supports real-time speech translation across 63 languages during meetings using Gemini 4 Live Translate. Users can utilize Fill with Gemini and the =AI function to populate up to 3,000 spreadsheet cells with cell-level web source citations in Google Sheets. The Rambler feature automatically removes filler words and formats text messages or emails on Pixel 10, Pixel 11, and motorola signature 27 devices. Google Translate offers pronunciation practice on Android in English, Spanish, and Hindi, specifically available in the U.S. and India.",
+        "why_it_matters": "Review these collaboration features to improve productivity across client communication and data organization tasks."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce Engineering Details Unified AI Platform Architecture",
+        "text": "Salesforce unified five separate legacy AI stacks into one platform that supports generative, agentic, and predictive AI development. The LLM Gateway provides teams with consistent access to external and internally hosted models while handling integrations and rate limiting. The Trust Layer provides protections such as PII masking, toxicity detection, and prompt-injection defense. The AI Router manages access to internally hosted models across regions and handles routing and rerouting during constraints or failures. Salesforce hosts AI models across 30+ regions to manage capacity challenges. Getting the capability to host multiple models on a single endpoint to production readiness took roughly a year of sustained engineering with AWS.",
+        "why_it_matters": "Leverage the unified AI platform and Trust Layer features to secure and scale agentic solutions in client orgs."
+       }
+      ],
+      "question": "Has anyone already used this in a client org?",
+      "quiz": []
+     },
+     "problems": [
+      "a story text has 83 words (should be 20 to 55)",
+      "a story text has 106 words (should be 20 to 55)"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Daily AI and Salesforce Digest for Consulting Teams",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google AI Updates Feature Real-Time Translation and Spreadsheet Automation",
+        "text": "Google Meet supports real-time speech translation across 63 languages during meetings using Gemini 4 Live Translate. Users can utilize Fill with Gemini and the =AI function to populate up to 3,000 spreadsheet cells with cell-level web source citations in Google Sheets.",
+        "why_it_matters": "Review these collaboration features to improve productivity across client communication and data organization tasks."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce Engineering Details Unified AI Platform Architecture",
+        "text": "Salesforce unified five separate legacy AI stacks into one platform that supports generative, agentic, and predictive AI development. The LLM Gateway provides teams with consistent access to external and internally hosted models while handling integrations and rate limiting. The Trust Layer provides protections such as PII masking, toxicity detection, and prompt-injection defense.",
+        "why_it_matters": "Leverage the unified AI platform and Trust Layer features to secure and scale agentic solutions in client orgs."
+       }
+      ],
+      "question": "Has anyone already used this in a client org?",
+      "quiz": []
+     },
+     "problems": [
+      "The draft includes a quiz question 'Has anyone already used this in a client org?' which is not supported by the facts and cannot be used since the EARLIER FACTS list is empty."
+     ]
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Google Meet now supports real-time speech translation across 63 languages during meetings using Gemini 4 Live Translate.",
+       "evidence": "real-time speech translation in Google Meet now works across any combination of 63 languages during one-on-one and team meetings"
+      },
+      {
+       "id": "f2",
+       "fact": "Users can utilize Fill with Gemini and the =AI function to populate up to 3,000 spreadsheet cells with cell-level web source citations in Google Sheets.",
+       "evidence": "populate, categorize, or research up to 3,000 cells per request, complete with cell-level web source citations"
+      },
+      {
+       "id": "f4",
+       "fact": "The Rambler feature automatically removes filler words and formats text messages or emails on Pixel 10, Pixel 11, and motorola signature 27 devices.",
+       "evidence": "Available as part of Gemini Intelligence on Pixel 10 and Pixel 11 devices, as well as the new motorola signature 27, Rambler lets you speak naturally"
+      },
+      {
+       "id": "f5",
+       "fact": "Google Translate offers pronunciation practice on Android in English, Spanish, and Hindi, specifically available in the U.S. and India.",
+       "evidence": "pronunciation practice in the Google Translate app on Android (available in the U.S. and India in English, Spanish, and Hindi)"
+      }
+     ],
+     "dropped": [
+      "f3: number 1.2 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce unified five separate legacy AI stacks into one platform that supports generative, agentic, and predictive AI development.",
+       "evidence": "Salesforce’s predictive AI applications once ran on five separate legacy AI stacks. We unified them into one platform that now supports generative, agentic, and predictive AI development across Salesforce clouds."
+      },
+      {
+       "id": "f2",
+       "fact": "The LLM Gateway provides teams with consistent access to external and internally hosted models while handling integrations and rate limiting.",
+       "evidence": "At the entry point is our large language model (LLM) Gateway. It gives teams consistent access to external and internally hosted models. It handles provider integrations, authentication, routing, capacity and regional deployment, alongside rate limiting and metering."
+      },
+      {
+       "id": "f3",
+       "fact": "The Trust Layer provides protections such as PII masking, toxicity detection, and prompt-injection defense.",
+       "evidence": "It also provides access to the Trust Layer, with protections such as PII masking, toxicity detection and prompt-injection defense."
+      },
+      {
+       "id": "f4",
+       "fact": "The AI Router manages access to internally hosted models across regions and handles routing and rerouting during constraints or failures.",
+       "evidence": "The AI Router manages access to internally hosted models across regions, routing requests to the home region where possible and rerouting to other eligible regions when capacity is constrained or failures occur, subject to data-residency requirements."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce hosts AI models across 30+ regions to manage capacity challenges.",
+       "evidence": "Hosting AI models across 30+ regions introduces a formidable capacity management challenge."
+      },
+      {
+       "id": "f6",
+       "fact": "Getting the capability to host multiple models on a single endpoint to production readiness took roughly a year of sustained engineering with AWS.",
+       "evidence": "getting the capability to production readiness took roughly a year of sustained engineering with AWS."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  },
+  {
+   "stories": [
+    "https://openai.com/index/voyager",
+    "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Updates on OpenAI Voyager and Salesforce third-party integration security restrictions.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Introducing OpenAI Voyager",
+        "text": "OpenAI is introducing OpenAI Voyager to bring companies closer to the AI frontier. GPT-Ada is the first model available through the program, scoring 37.1 on the chip design portion of GDPx in persistent mode. Software written by GPT-Ada could cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+        "why_it_matters": "Review how new AI model benchmarks apply to your client architecture and development strategies."
+       },
+       {
+        "story_id": 2,
+        "tag": "SECURITY",
+        "title": "Why Does Salesforce Keep Disabling Third-Party Integrations?",
+        "text": "Salesforce disabled its integration with Conga in late November as part of provider restrictions. Salesforce issued 17 security advisories between November 10 and December 14 relating to third-party integrations. Salesforce confirmed on December 14 that access for Nexla would not be restored due to compliance criteria.",
+        "why_it_matters": "Audit all active third-party integrations and authentication methods in client orgs to ensure compliance before upcoming security deadlines."
+       }
+      ],
+      "question": "Has anyone already used this in a client org?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://openai.com/index/voyager",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "OpenAI is introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+       "evidence": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier."
+      },
+      {
+       "id": "f2",
+       "fact": "GPT-Ada is the first model being made available through the Voyager program.",
+       "evidence": "The first model we’re making available through Voyager is GPT-Ada."
+      },
+      {
+       "id": "f4",
+       "fact": "On the chip design portion of GDPx in persistent mode, GPT-Ada scored 37.1, which is more than twice Claude Fable 5.2's score of 15.6.",
+       "evidence": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6."
+      },
+      {
+       "id": "f5",
+       "fact": "A team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.",
+       "evidence": "For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency."
+      },
+      {
+       "id": "f6",
+       "fact": "Benchmarks validated by SemiAnalysis suggest software written by GPT-Ada could cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+       "evidence": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic"
+      },
+      {
+       "id": "f7",
+       "fact": "For CRITTERZ, the model built all characters, animations, environment, and game mechanics to let developers try more ideas.",
+       "evidence": "For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas"
+      }
+     ],
+     "dropped": [
+      "f3: number 64 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce disabled its integration with Conga in late November as part of a series of third-party provider restrictions.",
+       "evidence": "Salesforce’s decision to disable its integration with Conga in late November was not an isolated incident for third-party integrators."
+      },
+      {
+       "id": "f2",
+       "fact": "Between November 10 and December 14, Salesforce issued 17 security advisories relating to the suspension of third-party integrations.",
+       "evidence": "Between November 10 and December 14, Salesforce issued 17 security advisories relating to the suspension of third-party integrations."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce stated that the suspensions are preventive measures taken when detecting activity suggesting customer data may be at risk.",
+       "evidence": "Salesforce explained that these suspensions are a preventive measure taken when it detects activity suggesting customer data may be at risk"
+      },
+      {
+       "id": "f4",
+       "fact": "Salesforce confirmed on December 14 that it would not be restoring access for Nexla due to its inability to meet partner program compliance criteria.",
+       "evidence": "Salesforce confirmed on December 14 that it would not be restoring access at this time, citing Nexla’s inability to meet its partner program compliance criteria."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce's security roadmap outlines the retirement of several legacy authentication methods in February 2027.",
+       "evidence": "Its security roadmap outlines the retirement of several legacy authentication methods in February 2027"
+      },
+      {
+       "id": "f6",
+       "fact": "Stricter OAuth requirements are planned for March 30.",
+       "evidence": "stricter OAuth requirements from March 30"
+      },
+      {
+       "id": "f7",
+       "fact": "Support for Connected Apps is planned to end in Summer '27.",
+       "evidence": "the end of support for Connected Apps in Summer ‘27."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Tuesday, 22 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Introducing OpenAI Voyager",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- OpenAI is introducing OpenAI Voyager to bring companies closer to the AI frontier.\n- GPT-Ada is the first model available through the program, scoring 37.1 on the chip design portion of GDPx in persistent mode.\n- Software written by GPT-Ada could cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review how new AI model benchmarks apply to your client architecture and development strategies.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on OpenAI News",
+           "url": "https://openai.com/index/voyager"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SECURITY] Why Does Salesforce Keep Disabling Third-Party Integrations?",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce disabled its integration with Conga in late November as part of provider restrictions.\n- Salesforce issued 17 security advisories between November 10 and December 14 relating to third-party integrations.\n- Salesforce confirmed on December 14 that access for Nexla would not be restored due to compliance criteria.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Audit all active third-party integrations and authentication methods in client orgs to ensure compliance before upcoming security deadlines.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Ben",
+           "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Has anyone already used this in a client org?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

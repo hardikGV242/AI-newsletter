@@ -1275,6 +1275,98 @@
    "headline": "Sandbox: the safe place to practise",
    "stories": [],
    "backup_id": "jargon-sandbox"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": 1,
+   "kind": "story",
+   "reason": "",
+   "headline": "Updates on OpenAI Voyager and Salesforce third-party integration security restrictions.",
+   "stories": [
+    {
+     "url": "https://openai.com/index/voyager",
+     "title": "Introducing OpenAI Voyager",
+     "source": "OpenAI News",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "OpenAI is introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+       "evidence": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier."
+      },
+      {
+       "id": "f2",
+       "fact": "GPT-Ada is the first model being made available through the Voyager program.",
+       "evidence": "The first model we’re making available through Voyager is GPT-Ada."
+      },
+      {
+       "id": "f4",
+       "fact": "On the chip design portion of GDPx in persistent mode, GPT-Ada scored 37.1, which is more than twice Claude Fable 5.2's score of 15.6.",
+       "evidence": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6."
+      },
+      {
+       "id": "f5",
+       "fact": "A team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency.",
+       "evidence": "For example, a team of agents using GPT-Ada increased throughput for GPT-6.3 Astra in Codex by more than 30% at comparable latency."
+      },
+      {
+       "id": "f6",
+       "fact": "Benchmarks validated by SemiAnalysis suggest software written by GPT-Ada could cut a $100 million hardware bill to as little as $28 million for the same traffic.",
+       "evidence": "Our benchmarks, validated by SemiAnalysis, suggest GPT-Ada’s software could cut a $100 million hardware bill to as little as $28 million for the same traffic"
+      },
+      {
+       "id": "f7",
+       "fact": "For CRITTERZ, the model built all characters, animations, environment, and game mechanics to let developers try more ideas.",
+       "evidence": "For CRITTERZ, the model built all the characters, animations, environment, and game mechanics so the developers could try more ideas"
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforceben.com/why-does-salesforce-keep-disabling-third-party-integrations/",
+     "title": "Why Does Salesforce Keep Disabling Third-Party Integrations?",
+     "source": "Salesforce Ben",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce disabled its integration with Conga in late November as part of a series of third-party provider restrictions.",
+       "evidence": "Salesforce’s decision to disable its integration with Conga in late November was not an isolated incident for third-party integrators."
+      },
+      {
+       "id": "f2",
+       "fact": "Between November 10 and December 14, Salesforce issued 17 security advisories relating to the suspension of third-party integrations.",
+       "evidence": "Between November 10 and December 14, Salesforce issued 17 security advisories relating to the suspension of third-party integrations."
+      },
+      {
+       "id": "f3",
+       "fact": "Salesforce stated that the suspensions are preventive measures taken when detecting activity suggesting customer data may be at risk.",
+       "evidence": "Salesforce explained that these suspensions are a preventive measure taken when it detects activity suggesting customer data may be at risk"
+      },
+      {
+       "id": "f4",
+       "fact": "Salesforce confirmed on December 14 that it would not be restoring access for Nexla due to its inability to meet partner program compliance criteria.",
+       "evidence": "Salesforce confirmed on December 14 that it would not be restoring access at this time, citing Nexla’s inability to meet its partner program compliance criteria."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce's security roadmap outlines the retirement of several legacy authentication methods in February 2027.",
+       "evidence": "Its security roadmap outlines the retirement of several legacy authentication methods in February 2027"
+      },
+      {
+       "id": "f6",
+       "fact": "Stricter OAuth requirements are planned for March 30.",
+       "evidence": "stricter OAuth requirements from March 30"
+      },
+      {
+       "id": "f7",
+       "fact": "Support for Connected Apps is planned to end in Summer '27.",
+       "evidence": "the end of support for Connected Apps in Summer ‘27."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }
