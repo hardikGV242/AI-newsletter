@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-23",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce Architecture Updates and AI Productivity Features",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google Details Productivity Updates Across Gemini and Google Workspace",
+        "text": "Google Sheets users can populate or research up to 3,000 cells per request using Fill with Gemini and the =AI function. Anyone with a Google Account can generate 25 AI videos per month in Google Vids until January 31, 2027. Real-time speech translation in Google Meet supports any combination of 63 languages during meetings.",
+        "why_it_matters": "Evaluate these productivity features to help client teams streamline research and video creation."
+       },
+       {
+        "story_id": 2,
+        "tag": "AGENTFORCE",
+        "title": "Salesforce Unifies AI Stacks and Details LLM Gateway Security",
+        "text": "Salesforce unified 5 separate legacy AI stacks into a single platform supporting generative, agentic, and predictive AI development across Salesforce clouds. Salesforce's LLM Gateway provides consistent model access alongside Trust Layer protections like PII masking, toxicity detection, and prompt-injection defense.",
+        "why_it_matters": "Advise clients to use the unified Trust Layer protections when planning enterprise AI deployments."
+       }
+      ],
+      "question": "How would you advise a client looking to implement Salesforce LLM Gateway for enterprise AI?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Real-time speech translation in Google Meet supports any combination of 63 languages during meetings.",
+       "evidence": "real-time speech translation in Google Meet now works across any combination of 63 languages during one-on-one and team meetings."
+      },
+      {
+       "id": "f2",
+       "fact": "Google Sheets users can populate or research up to 3,000 cells per request using Fill with Gemini and the =AI function.",
+       "evidence": "Use Fill with Gemini and the =AI function in Google Sheets to populate, categorize, or research up to 3,000 cells per request"
+      },
+      {
+       "id": "f3",
+       "fact": "Anyone with a Google Account can generate 25 AI videos per month in Google Vids until January 31, 2027.",
+       "evidence": "From now until January 31, 2027, anyone with a Google Account can generate 6 times more AI videos, jumping from 4 to 25 videos per month."
+      },
+      {
+       "id": "f4",
+       "fact": "Rambler is available on Pixel 10, Pixel 11, and motorola signature 27 devices as part of Gemini Intelligence.",
+       "evidence": "Available as part of Gemini Intelligence on Pixel 10 and Pixel 11 devices, as well as the new motorola signature 27, Rambler lets you speak naturally"
+      },
+      {
+       "id": "f5",
+       "fact": "Pronunciation practice in the Google Translate app on Android is available in English, Spanish, and Hindi in the U.S. and India.",
+       "evidence": "pronunciation practice in the Google Translate app on Android (available in the U.S. and India in English, Spanish, and Hindi)."
+      },
+      {
+       "id": "f6",
+       "fact": "AI-generated summaries for long email threads in Gmail are available to personal Gmail accounts.",
+       "evidence": "Or catch up on long threads with AI-generated summaries, available to personal Gmail accounts."
+      }
+     ],
+     "dropped": []
+    },
+    {
+     "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce unified five separate legacy AI stacks into a single platform supporting generative, agentic, and predictive AI development across Salesforce clouds.",
+       "evidence": "We unified them into one platform that now supports generative, agentic, and predictive AI development across Salesforce clouds."
+      },
+      {
+       "id": "f2",
+       "fact": "Salesforce's LLM Gateway provides consistent model access alongside Trust Layer protections like PII masking, toxicity detection, and prompt-injection defense.",
+       "evidence": "It also provides access to the Trust Layer, with protections such as PII masking, toxicity detection and prompt-injection defense."
+      },
+      {
+       "id": "f4",
+       "fact": "Achieving production readiness for hosting multiple models on a single endpoint required roughly a year of sustained engineering with AWS.",
+       "evidence": "getting the capability to production readiness took roughly a year of sustained engineering with AWS."
+      },
+      {
+       "id": "f5",
+       "fact": "Salesforce paused further investment in its internal LLM benchmarking and optimization service when strategic priorities shifted toward external frontier models.",
+       "evidence": "We built an automated service to benchmark and optimize internally hosted LLMs, but as priorities shifted toward external frontier models, we paused further investment."
+      }
+     ],
+     "dropped": [
+      "f3: number 30 not in its evidence"
+     ]
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Wednesday, 23 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Google Details Productivity Updates Across Gemini and Google Workspace",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Google Sheets users can populate or research up to 3,000 cells per request using Fill with Gemini and the =AI function.\n- Anyone with a Google Account can generate 25 AI videos per month in Google Vids until January 31, 2027.\n- Real-time speech translation in Google Meet supports any combination of 63 languages during meetings.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Evaluate these productivity features to help client teams streamline research and video creation.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Google AI Blog",
+           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AGENTFORCE] Salesforce Unifies AI Stacks and Details LLM Gateway Security",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce unified 5 separate legacy AI stacks into a single platform supporting generative, agentic, and predictive AI development across Salesforce clouds.\n- Salesforce's LLM Gateway provides consistent model access alongside Trust Layer protections like PII masking, toxicity detection, and prompt-injection defense.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Advise clients to use the unified Trust Layer protections when planning enterprise AI deployments.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Engineering",
+           "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 How would you advise a client looking to implement Salesforce LLM Gateway for enterprise AI?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
