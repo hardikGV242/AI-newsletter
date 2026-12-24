@@ -1444,6 +1444,83 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": 3,
+   "kind": "story",
+   "reason": "",
+   "headline": "Real-time AI security oversight and new developer features for Spring 27.",
+   "stories": [
+    {
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "title": "Bringing real-time security oversight to AI agents",
+     "source": "Google DeepMind Blog",
+     "category": "ai",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "High-stakes moves like sending data to an unfamiliar site or deleting unsaved work are designed to pause for approval or stop outright.",
+       "evidence": "high-stakes moves—like sending data to an unfamiliar site or deleting unsaved work—are designed to pause for approval or stop outright."
+      },
+      {
+       "id": "f3",
+       "fact": "The security oversight agent currently protects tens of millions of live internal developer actions at Google.",
+       "evidence": "It already protects tens of millions of live internal developer actions at Google"
+      },
+      {
+       "id": "f4",
+       "fact": "An initial rollout is underway for individuals in Google Antigravity’s Auto mode, starting with key actions like running commands and accessing web links.",
+       "evidence": "we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode—starting with key actions like running commands and accessing web links"
+      },
+      {
+       "id": "f5",
+       "fact": "The rollout also includes code execution in the Gemini app.",
+       "evidence": "as well as for code execution in the Gemini app."
+      },
+      {
+       "id": "f6",
+       "fact": "In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x.",
+       "evidence": "In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone."
+      },
+      {
+       "id": "f7",
+       "fact": "The system lets nearly 99 percent of actions across Google’s live internal workflows pass without interruption.",
+       "evidence": "lets nearly 99% of actions across Google’s live internal workflows pass without interruption."
+      }
+     ]
+    },
+    {
+     "url": "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/",
+     "title": "Top 10 Salesforce Spring ’27 Features for Developers",
+     "source": "Salesforce Ben",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "Both the @IsTest(critical=true) and @IsTest(testFor='ApexClass:ClassName') annotations require API version 66.0 or later.",
+       "evidence": "Note that both annotations need API version 66.0 or later."
+      },
+      {
+       "id": "f3",
+       "fact": "The @AfterClass annotation for Apex integration tests is available in Developer Preview for Developer Edition scratch orgs with ApexIntegrationTests enabled.",
+       "evidence": "This is available to Developer Edition scratch orgs with ApexIntegrationTests enabled."
+      },
+      {
+       "id": "f4",
+       "fact": "Production use of an extended MCP server requires usage-based billing with Flex Credits.",
+       "evidence": "But before you get too excited, note that production use of an extended server needs usage-based billing with Flex Credits."
+      },
+      {
+       "id": "f5",
+       "fact": "Developers can build web apps using the Vue framework directly on the Salesforce platform starting in the Spring '27 release.",
+       "evidence": "You can choose to build web apps using the Vue framework and run them directly on the Salesforce platform starting in the Spring ’27 release."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }

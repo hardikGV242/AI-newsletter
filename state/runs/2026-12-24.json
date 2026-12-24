@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-24",
+ "attempts": [
+  {
+   "stories": [
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Real-time security oversight and new developer features for Spring 27.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Bringing real-time security oversight to AI agents",
+        "text": "High-stakes moves like sending data to an unfamiliar site or deleting unsaved work are designed to pause for approval or stop outright. An initial rollout is underway for individuals in Google Antigravity Auto mode, starting with key actions like running commands and accessing web links. The system lets nearly 99 percent of actions across Google live internal workflows pass without interruption.",
+        "why_it_matters": "Review similar approval guardrails when designing autonomous AI agents in client orgs to prevent unauthorized data actions."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Top 10 Salesforce Spring 27 Features for Developers",
+        "text": "Both the @IsTest(critical=true) and @IsTest(testFor='ApexClass:ClassName') annotations require API version 66.0 or later. The @AfterClass annotation for Apex integration tests is available in Developer Preview for Developer Edition scratch orgs with ApexIntegrationTests enabled. Developers can build web apps using the Vue framework directly on the Salesforce platform starting in the Spring '27 release.",
+        "why_it_matters": "Check API version 66.0 requirements and plan for Vue framework adoption in upcoming client development cycles."
+       }
+      ],
+      "question": "Who will try this in a sandbox and share what they find?",
+      "quiz": []
+     },
+     "problems": [
+      "story 2 title: the number 10 is not in the source facts"
+     ]
+    },
+    {
+     "draft": {
+      "headline": "Real-time AI security oversight and new developer features for Spring 27.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Bringing real-time security oversight to AI agents",
+        "text": "High-stakes moves like sending data to an unfamiliar site or deleting unsaved work are designed to pause for approval or stop outright. An initial rollout is underway for individuals in Google Antigravity's Auto mode. The system lets nearly 99 percent of actions across Google live internal workflows pass without interruption.",
+        "why_it_matters": "Review approval guardrails when designing autonomous AI agents in client orgs to prevent unauthorized data actions."
+       },
+       {
+        "story_id": 2,
+        "tag": "SF RELEASE",
+        "title": "Salesforce Spring 27 Features for Developers",
+        "text": "Both the @IsTest(critical=true) and @IsTest(testFor='ApexClass:ClassName') annotations require API version 66.0 or later. The @AfterClass annotation for Apex integration tests is available in Developer Preview for Developer Edition scratch orgs with ApexIntegrationTests enabled. Developers can build web apps using the Vue framework directly on the Salesforce platform starting in the Spring '27 release.",
+        "why_it_matters": "Check API version 66.0 requirements and plan for Vue framework adoption in upcoming client development work."
+       }
+      ],
+      "question": "Who will try this in a sandbox and share what they find?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "High-stakes moves like sending data to an unfamiliar site or deleting unsaved work are designed to pause for approval or stop outright.",
+       "evidence": "high-stakes moves—like sending data to an unfamiliar site or deleting unsaved work—are designed to pause for approval or stop outright."
+      },
+      {
+       "id": "f3",
+       "fact": "The security oversight agent currently protects tens of millions of live internal developer actions at Google.",
+       "evidence": "It already protects tens of millions of live internal developer actions at Google"
+      },
+      {
+       "id": "f4",
+       "fact": "An initial rollout is underway for individuals in Google Antigravity’s Auto mode, starting with key actions like running commands and accessing web links.",
+       "evidence": "we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode—starting with key actions like running commands and accessing web links"
+      },
+      {
+       "id": "f5",
+       "fact": "The rollout also includes code execution in the Gemini app.",
+       "evidence": "as well as for code execution in the Gemini app."
+      },
+      {
+       "id": "f6",
+       "fact": "In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x.",
+       "evidence": "In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone."
+      },
+      {
+       "id": "f7",
+       "fact": "The system lets nearly 99 percent of actions across Google’s live internal workflows pass without interruption.",
+       "evidence": "lets nearly 99% of actions across Google’s live internal workflows pass without interruption."
+      }
+     ],
+     "dropped": [
+      "f1: number 21 not in its evidence"
+     ]
+    },
+    {
+     "url": "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/",
+     "facts": [
+      {
+       "id": "f2",
+       "fact": "Both the @IsTest(critical=true) and @IsTest(testFor='ApexClass:ClassName') annotations require API version 66.0 or later.",
+       "evidence": "Note that both annotations need API version 66.0 or later."
+      },
+      {
+       "id": "f3",
+       "fact": "The @AfterClass annotation for Apex integration tests is available in Developer Preview for Developer Edition scratch orgs with ApexIntegrationTests enabled.",
+       "evidence": "This is available to Developer Edition scratch orgs with ApexIntegrationTests enabled."
+      },
+      {
+       "id": "f4",
+       "fact": "Production use of an extended MCP server requires usage-based billing with Flex Credits.",
+       "evidence": "But before you get too excited, note that production use of an extended server needs usage-based billing with Flex Credits."
+      },
+      {
+       "id": "f5",
+       "fact": "Developers can build web apps using the Vue framework directly on the Salesforce platform starting in the Spring '27 release.",
+       "evidence": "You can choose to build web apps using the Vue framework and run them directly on the Salesforce platform starting in the Spring ’27 release."
+      }
+     ],
+     "dropped": [
+      "f1: number 27 not in its evidence",
+      "f6: number 24 not in its evidence"
+     ]
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Thursday, 24 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Bringing real-time security oversight to AI agents",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- High-stakes moves like sending data to an unfamiliar site or deleting unsaved work are designed to pause for approval or stop outright.\n- An initial rollout is underway for individuals in Google Antigravity's Auto mode.\n- The system lets nearly 99 percent of actions across Google live internal workflows pass without interruption.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review approval guardrails when designing autonomous AI agents in client orgs to prevent unauthorized data actions.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Google DeepMind Blog",
+           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[SF RELEASE] Salesforce Spring 27 Features for Developers",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Both the @IsTest(critical=true) and @IsTest(testFor='ApexClass:ClassName') annotations require API version 66.0 or later.\n- The @AfterClass annotation for Apex integration tests is available in Developer Preview for Developer Edition scratch orgs with ApexIntegrationTests enabled.\n- Developers can build web apps using the Vue framework directly on the Salesforce platform starting in the Spring '27 release.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Check API version 66.0 requirements and plan for Vue framework adoption in upcoming client development work.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Ben",
+           "url": "https://www.salesforceben.com/top-10-salesforce-spring-27-features-for-developers/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Who will try this in a sandbox and share what they find?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
