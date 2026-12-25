@@ -1521,6 +1521,15 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": 4,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "Report or dashboard: which one do you need?",
+   "stories": [],
+   "backup_id": "tip-report-dashboard"
   }
  ]
 }
