@@ -1530,6 +1530,15 @@
    "headline": "Report or dashboard: which one do you need?",
    "stories": [],
    "backup_id": "tip-report-dashboard"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": 0,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "Try it today: summarise a long thread",
+   "stories": [],
+   "backup_id": "try-summary"
   }
  ]
 }

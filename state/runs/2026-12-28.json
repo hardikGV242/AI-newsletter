@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-28",
+ "attempts": [],
+ "feed_errors": [],
+ "kind": "backup",
+ "reason": "no story passed all the checks",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Monday, 28 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[TRY IT TODAY] Try it today: summarise a long thread",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "Pick a long email thread or document that is safe to use with your company's approved AI tool. Ask: \"Summarise this in five bullet points, then list any decisions and open questions.\" Then compare the result with the original to see what it got right.\n\nOnly use tools your company has approved, and never paste customer or confidential data into other ones.",
+         "wrap": true,
+         "spacing": "Small"
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Try it and tell us in the replies: did it save you time?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
