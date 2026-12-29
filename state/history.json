@@ -1539,6 +1539,55 @@
    "headline": "Try it today: summarise a long thread",
    "stories": [],
    "backup_id": "try-summary"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": 1,
+   "kind": "story",
+   "reason": "",
+   "headline": "Salesforce Commerce uses AI tools to maintain high availability",
+   "stories": [
+    {
+     "url": "https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks/",
+     "title": "AI-Powered SRE: How Salesforce Commerce Engineering Sustained 99.999% Availability Under Peak Traffic and Bot Attacks",
+     "source": "Salesforce Engineering",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Salesforce Commerce sustained 99.999% availability during a holiday shopping period that generated $5.8 billion in gross merchandise value.",
+       "evidence": "Salesforce Commerce sustained 99.999% availability during a holiday period that generated $5.8 billion in gross merchandise value (GMV)."
+      },
+      {
+       "id": "f2",
+       "fact": "During Cyber Week, Warden monitored live production stacks, ran more than 1,200 investigations over seven days, and conducted twice-daily service health reviews.",
+       "evidence": "Warden monitored all our live production stacks, ran more than 1,200 investigations over seven days, and conducted twice-daily B2C Commerce service health reviews"
+      },
+      {
+       "id": "f3",
+       "fact": "Prior to Cyber Week, the team's first automatic mitigation blocked approximately 15 million requests during a scraping attack.",
+       "evidence": "Ahead of Cyber Week, our first automatic mitigation blocked approximately 15 million requests during a scraping attack."
+      },
+      {
+       "id": "f4",
+       "fact": "The Commerce Investigation Agent identified likely bot activity within three minutes and 25 seconds of a storefront alert during Cyber Week.",
+       "evidence": "During Cyber Week, our Commerce Investigation Agent identified likely bot activity within three minutes and 25 seconds of a storefront alert."
+      },
+      {
+       "id": "f5",
+       "fact": "Out of 207 selected Cyber Week cases, 38 had sufficient independent evidence to evaluate team recommendations and 55 had sufficient evidence to evaluate incident causation.",
+       "evidence": "Of 207 selected Cyber Week cases, 38 had sufficient independent evidence to evaluate team recommendations, and 55 had sufficient evidence to evaluate incident causation:"
+      },
+      {
+       "id": "f6",
+       "fact": "Odin is a workflow orchestration service surfaced through Slack that manages specialist approvals, change-control records, enforcement, verification, and rollback requirements.",
+       "evidence": "Odin, our workflow orchestration service surfaced through Slack, manages specialist approvals, change-control records, enforcement, verification, and rollback requirements:"
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }
