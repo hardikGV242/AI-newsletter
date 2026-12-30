@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-30",
+ "attempts": [
+  {
+   "stories": [
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Google announces new Gemini AI models and Google Flow agent updates",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "AI RADAR",
+        "title": "Google updates Gemini model lineup and Google Flow agent features",
+        "text": "Gemini Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens. Gemini Titanium is rolling out to approved partners through the new Fairwind Beacon tier. The upgraded agent inside Google Flow is currently in early access on desktop web for eligible Google AI Ultra subscribers.",
+        "why_it_matters": "Assess these new Gemini model tiers and efficiency gains when designing external AI architecture for clients."
+       }
+      ],
+      "question": "How would you advise a client interested in testing Gemini Titanium or the Google Flow agent?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Gemini Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens.",
+       "evidence": "It matches Hydrogen’s top intelligence score while using over 40% fewer output tokens, and cuts estimated live coding costs by 20% to 30% in internal tests."
+      },
+      {
+       "id": "f2",
+       "fact": "Gemini Titanium is rolling out to approved partners through the new Fairwind Beacon tier.",
+       "evidence": "Titanium is now rolling out to approved partners through the new Fairwind Beacon tier."
+      },
+      {
+       "id": "f3",
+       "fact": "Lyria 4 is available in Google Flow Music, the Gemini API, AI Studio, Gemini for business, the Gemini app, and YouTube.",
+       "evidence": "Lyria 4 is now available in Google Flow Music, the Gemini API, AI Studio, Gemini for business, the Gemini app and YouTube."
+      },
+      {
+       "id": "f4",
+       "fact": "Intelligent eyewear created with Gentle Monster, Warby Parker, and Samsung is available online and in stores.",
+       "evidence": "Created with Gentle Monster and Warby Parker in collaboration with Samsung, our new intelligent eyewear collections are officially available online and in stores."
+      },
+      {
+       "id": "f5",
+       "fact": "The upgraded agent inside Google Flow is currently in early access on desktop web for eligible Google AI Ultra subscribers.",
+       "evidence": "Now in early access on desktop web for eligible Google AI Ultra subscribers, the upgraded agent inside Google Flow handles longer, multi-shot video productions inside a single chat thread."
+      },
+      {
+       "id": "f6",
+       "fact": "Gemini Live Duplex 1 is a full-duplex model capable of seeing, hearing, and speaking simultaneously.",
+       "evidence": "Gemini Live Duplex 1 is our first full-duplex model capable of seeing, hearing, and speaking simultaneously."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Wednesday, 30 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[AI RADAR] Google updates Gemini model lineup and Google Flow agent features",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Good"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Gemini Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens.\n- Gemini Titanium is rolling out to approved partners through the new Fairwind Beacon tier.\n- The upgraded agent inside Google Flow is currently in early access on desktop web for eligible Google AI Ultra subscribers.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Assess these new Gemini model tiers and efficiency gains when designing external AI architecture for clients.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Google AI Blog",
+           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 How would you advise a client interested in testing Gemini Titanium or the Google Flow agent?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}
