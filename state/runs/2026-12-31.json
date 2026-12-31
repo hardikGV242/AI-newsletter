@@ -1,0 +1,152 @@
+{
+ "date": "2026-12-31",
+ "attempts": [
+  {
+   "stories": [
+    "https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/"
+   ],
+   "rounds": [
+    {
+     "draft": {
+      "headline": "Salesforce engineering team shares autonomous framework results and architecture details.",
+      "stories": [
+       {
+        "story_id": 1,
+        "tag": "DEV / FLOW",
+        "title": "Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale",
+        "text": "Salesforce delivered the first version of the autonomous engineering framework in approximately 2 weeks. Preliminary results showed automatic pull request generation for 56% of work items with human validation. Teams established GUS as the source of truth to map structured ticket fields to EngOS behaviors.",
+        "why_it_matters": "Review internal system mapping approaches to ensure work item tracking aligns with automated delivery pipelines."
+       }
+      ],
+      "question": "Who will try this in a sandbox and share what they find?",
+      "quiz": []
+     },
+     "problems": []
+    }
+   ],
+   "fact_sheets": [
+    {
+     "url": "https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Following extensive preparation, the team delivered the first version of the autonomous engineering framework in approximately two weeks.",
+       "evidence": "Following extensive preparation, the team delivered its first version in approximately two weeks."
+      },
+      {
+       "id": "f2",
+       "fact": "Preliminary results showed automatic pull request generation for 56% of work items with human validation, while some teams reported up to 5x productivity improvements.",
+       "evidence": "Preliminary results showed automatic pull request generation for 56% of work items, with human validation, while some teams reported up to 5x productivity improvements."
+      },
+      {
+       "id": "f3",
+       "fact": "The team determined that nine workflows could cover all 72 use cases submitted by one cloud segment.",
+       "evidence": "When one cloud segment submitted 72 workflows, we determined that nine workflows, including two additions, could cover all 72 use cases."
+      },
+      {
+       "id": "f4",
+       "fact": "Salesforce established GUS, its internal work-item tracking system, as the source of truth to map structured ticket fields to EngOS behaviors.",
+       "evidence": "We established GUS, our internal work-item tracking system, as the source of truth, mapping structured ticket fields to EngOS behaviors:"
+      },
+      {
+       "id": "f5",
+       "fact": "The team aims to preserve loose coupling across approximately 30 engineering systems by standardizing event payloads and API signatures.",
+       "evidence": "By progressively standardizing event payloads and API signatures across approximately 30 engineering systems, we aim to preserve loose coupling and allow subsystems to evolve independently."
+      },
+      {
+       "id": "f6",
+       "fact": "Salesforce plans to move EngOS and other subsystems into virtual environments as an important next step.",
+       "evidence": "Moving EngOS and other subsystems into virtual environments is an important next step."
+      }
+     ],
+     "dropped": []
+    }
+   ]
+  }
+ ],
+ "feed_errors": [],
+ "kind": "story",
+ "reason": "",
+ "message": {
+  "type": "message",
+  "attachments": [
+   {
+    "contentType": "application/vnd.microsoft.card.adaptive",
+    "contentUrl": null,
+    "content": {
+     "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+     "type": "AdaptiveCard",
+     "version": "1.4",
+     "body": [
+      {
+       "type": "TextBlock",
+       "text": "⚡ SF & AI Daily Pulse",
+       "wrap": true,
+       "size": "Large",
+       "weight": "Bolder"
+      },
+      {
+       "type": "TextBlock",
+       "text": "Thursday, 31 Dec 2026 • Curated by Gemini for our Salesforce Team",
+       "wrap": true,
+       "isSubtle": true,
+       "spacing": "None"
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "[DEV / FLOW] Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale",
+         "wrap": true,
+         "weight": "Bolder",
+         "color": "Accent"
+        },
+        {
+         "type": "TextBlock",
+         "text": "- Salesforce delivered the first version of the autonomous engineering framework in approximately 2 weeks.\n- Preliminary results showed automatic pull request generation for 56% of work items with human validation.\n- Teams established GUS as the source of truth to map structured ticket fields to EngOS behaviors.",
+         "wrap": true,
+         "spacing": "Small"
+        },
+        {
+         "type": "TextBlock",
+         "text": "**Client Impact:** Review internal system mapping approaches to ensure work item tracking aligns with automated delivery pipelines.",
+         "wrap": true,
+         "spacing": "Small",
+         "isSubtle": true
+        },
+        {
+         "type": "ActionSet",
+         "spacing": "Small",
+         "actions": [
+          {
+           "type": "Action.OpenUrl",
+           "title": "Read on Salesforce Engineering",
+           "url": "https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "Container",
+       "separator": true,
+       "spacing": "Medium",
+       "items": [
+        {
+         "type": "TextBlock",
+         "text": "💬 Who will try this in a sandbox and share what they find?",
+         "wrap": true,
+         "weight": "Bolder"
+        }
+       ],
+       "style": "emphasis"
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

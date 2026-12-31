@@ -1637,6 +1637,55 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": 3,
+   "kind": "story",
+   "reason": "",
+   "headline": "Salesforce engineering team shares autonomous framework results and architecture details.",
+   "stories": [
+    {
+     "url": "https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/",
+     "title": "Claude Beyond Code Generation: Architecting Autonomous Engineering at Scale",
+     "source": "Salesforce Engineering",
+     "category": "salesforce",
+     "facts": [
+      {
+       "id": "f1",
+       "fact": "Following extensive preparation, the team delivered the first version of the autonomous engineering framework in approximately two weeks.",
+       "evidence": "Following extensive preparation, the team delivered its first version in approximately two weeks."
+      },
+      {
+       "id": "f2",
+       "fact": "Preliminary results showed automatic pull request generation for 56% of work items with human validation, while some teams reported up to 5x productivity improvements.",
+       "evidence": "Preliminary results showed automatic pull request generation for 56% of work items, with human validation, while some teams reported up to 5x productivity improvements."
+      },
+      {
+       "id": "f3",
+       "fact": "The team determined that nine workflows could cover all 72 use cases submitted by one cloud segment.",
+       "evidence": "When one cloud segment submitted 72 workflows, we determined that nine workflows, including two additions, could cover all 72 use cases."
+      },
+      {
+       "id": "f4",
+       "fact": "Salesforce established GUS, its internal work-item tracking system, as the source of truth to map structured ticket fields to EngOS behaviors.",
+       "evidence": "We established GUS, our internal work-item tracking system, as the source of truth, mapping structured ticket fields to EngOS behaviors:"
+      },
+      {
+       "id": "f5",
+       "fact": "The team aims to preserve loose coupling across approximately 30 engineering systems by standardizing event payloads and API signatures.",
+       "evidence": "By progressively standardizing event payloads and API signatures across approximately 30 engineering systems, we aim to preserve loose coupling and allow subsystems to evolve independently."
+      },
+      {
+       "id": "f6",
+       "fact": "Salesforce plans to move EngOS and other subsystems into virtual environments as an important next step.",
+       "evidence": "Moving EngOS and other subsystems into virtual environments is an important next step."
+      }
+     ]
+    }
+   ],
+   "quiz": [],
+   "quiz_revealed": false
   }
  ]
 }
