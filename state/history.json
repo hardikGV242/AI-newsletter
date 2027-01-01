@@ -1686,6 +1686,15 @@
    ],
    "quiz": [],
    "quiz_revealed": false
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": 4,
+   "kind": "backup",
+   "reason": "no story passed all the checks",
+   "headline": "What would you do? The confident draft",
+   "stories": [],
+   "backup_id": "what-would-you-do"
   }
  ]
 }
